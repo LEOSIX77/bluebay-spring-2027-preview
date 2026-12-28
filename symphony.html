@@ -555,7 +555,8 @@ header{mask-image:linear-gradient(#000 84%,transparent 98%),radial-gradient(elli
 #joint .formula div:not(.pack60){background:#fff1cd;color:#812423;border-color:#e7b358;min-height:4em;display:grid;align-content:center}
 #bonus .envelopes div:before{display:none}
 #bonus .envelopes{transform:none}
-#bonus .envelopes div{inset:-14% auto auto 50%;width:auto;height:128%;aspect-ratio:1;background:url(soundbook/print.webp) center/contain no-repeat;transform:translateX(-50%) rotate(-9deg);clip-path:polygon(46.8% 7.4%,86.3% 20.9%,54.9% 92%,15.7% 78%)}
+#bonus .envelopes:after{display:block;width:auto;bottom:auto;z-index:1;border-radius:0;content:"";position:absolute;left:50%;top:50%;height:119%;aspect-ratio:3/2;background:url(soundbook/packet-red.webp) center/contain no-repeat;clip-path:polygon(49.5% 53.8%,75.6% 22.6%,78% 21%,81% 20.7%,84% 21.7%,87% 24%,89.7% 28%,91.3% 32%,91.6% 36%,90.4% 39%,63.5% 73%);transform-origin:70% 45%;transform:translate(-85%,-45%) rotate(-58deg) scale(1.29);filter:drop-shadow(0 2px 3px #670610)}
+#bonus .envelopes div{inset:-14% auto auto calc(50% + 2.9em);width:auto;height:128%;aspect-ratio:1;background:url(soundbook/print.webp) center/contain no-repeat;transform:translateX(-50%) rotate(-9deg);clip-path:polygon(46.8% 7.4%,86.3% 20.9%,54.9% 92%,15.7% 78%)}
 @media(max-width:760px){
 #new.new{padding-top:7cqw}
 #new.new h2:first-child{margin-bottom:7cqw}
