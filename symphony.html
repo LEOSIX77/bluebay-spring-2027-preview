@@ -60,27 +60,35 @@ footer{background:#851725;color:#fff1ce;margin-top:-1px}
 @media(max-width:760px){.holiday .gifts{padding-top:30%}.garland{height:22cqw}.holiday .joint{padding-top:22%}.holiday .finale h2{top:-20cqw}.holiday .finale .fire{left:8%;bottom:36%}.holiday .finale .fire.two{left:70%;bottom:37%}}
 </style>
 <style>
-#dates nav{margin-inline:-4cqw;gap:1.2cqw}
-#dates nav button{--ink:#17507b;color:var(--ink);background:transparent url(soundbook/frames.png) 0 0/200% 202% no-repeat;box-shadow:none;border-radius:0;aspect-ratio:1;width:100%;padding:0;position:relative;font:bold 2.35cqw/1.2 "Noto Sans TC",sans-serif;transform:none}
-#dates nav button:nth-child(2){background-size:200% 206%;background-position:100% 0;--ink:#a54115}
-#dates nav button:nth-child(3){background-position:0 96%;--ink:#b02621}
-#dates nav button:nth-child(4){background-position:100% 96%;--ink:#126153}
-#dates button:disabled:not(.active){filter:saturate(.68) brightness(.89);opacity:1}
-#dates nav button.active{filter:drop-shadow(0 5px 5px #b7692845);transform:scale(1.035)}
-#dates nav button:enabled:hover{transform:translateY(-4px)}
-#dates button :is(span,em,small){position:absolute;left:50%;transform:translate(-50%,-50%);white-space:nowrap;margin:0}
-#dates button span{top:38%;font:bold .7em Georgia}
-#dates button em{top:61%;font-size:.57em}
-#dates button small{top:74%;background:var(--ink);color:white;font-size:.51em;padding:.23em .65em;border-radius:2em}
+
+#dates{padding-top:0;background:linear-gradient(#ffedce 60%,#ffd092)}
+#dates .stage{border-radius:0;margin:0 -7% 0;mask-image:linear-gradient(transparent,#000 17%);padding-top:9%}
+#dates h2{color:#a33120;padding-top:3cqw;letter-spacing:.13em}
+#dates h2:before,#dates h2:after{content:"✦";font-size:.55em;color:#df842c;vertical-align:middle;margin:0 1em}
+#dates nav{gap:1.5cqw;margin:5cqw 0 0;padding-bottom:3cqw}
+#dates nav button{position:relative;background:#fff9e8;color:#982d21;border:2px solid #eeae65;border-radius:1em;box-shadow:0 .17em #e8a760;padding:1.14em 0 .58em;font:bold 2.26cqw/1.45 "Noto Sans TC",sans-serif;transform:none}
+#dates nav button:before{content:"";position:absolute;top:-1.55em;left:50%;transform:translateX(-50%);width:3.5em;height:3em;background:url(soundbook/icons.png) 0 50%/400% auto no-repeat}
+#dates nav button:nth-child(2):before{background-position:33.33% center}
+#dates nav button:nth-child(3):before{background-position:66.67% center}
+#dates nav button:nth-child(4):before{background-position:100% center}
+#dates nav button:disabled:not(.active){filter:saturate(.68) brightness(.92)}
+#dates nav button.active{border-color:#d83622;box-shadow:0 .17em #d83622}
+#dates nav button:enabled:hover{transform:translateY(-3px)}
+#dates button span{font:bold .73em Georgia;color:#93552c}
+#dates button em{font-size:.63em;color:#753c2e}
+#dates button small{font-size:.56em;color:#78513d;margin-top:.5em}
+#dates button:enabled.active small{color:white;background:#bf3925;border-radius:2em;width:fit-content;margin:.4em auto 0;padding:.05em 1em}
+.links{background:linear-gradient(#ffd092,#ffedce);color:#923624}
+@media(max-width:760px){#dates .stage{padding-top:15%}#dates nav{margin-top:10cqw;gap:10cqw 3cqw;padding-bottom:6cqw}#dates nav button{font-size:5.15cqw}#dates h2{padding-top:5cqw}}
 .giftpic{width:51%;min-width:0}
 .holiday .finale{background:linear-gradient(#b32828,transparent 22%),url(soundbook/night.png) center bottom/cover;min-height:33.33cqw}
 .holiday .finale h2{position:absolute;top:19%;left:0;width:100%;text-align:center}
-@media(max-width:760px){#dates nav button{font-size:4.95cqw}.giftpic{width:90%;margin-bottom:3%}.holiday .finale{min-height:48cqw}.holiday .finale h2{font-size:5cqw}}
+@media(max-width:760px){.giftpic{width:90%;margin-bottom:3%}.holiday .finale{min-height:48cqw}.holiday .finale h2{font-size:5cqw}}
 #gift.gifts{padding-top:11%}#joint.joint{padding-top:11%}
-@media(max-width:760px){#gift.gifts{padding-top:22%}#joint.joint{padding-top:16%}#dates button em{font-size:.6em}#dates button small{font-size:.565em}}
+@media(max-width:760px){#gift.gifts{padding-top:22%}#joint.joint{padding-top:16%}}
 </style><main><header><picture><source media="(max-width:760px)" srcset="soundbook/phone.jpg"><img src="soundbook/desktop.jpg" alt="倍力 2027 新春交響樂，四波好康過好年"></picture><a class="jump" href="#dates" aria-label="前往逛逛"></a></header>
-<section id="dates"><img class="spark" src="soundbook/spark2.webp"><h2>四波好康 <i>♫</i> 一起開演</h2><nav><button disabled><span>1/5–1/19</span>年前囤糧<em>指定飼料買大送小</em><small>尚未解鎖</small></button><button disabled><span>1/20–2/2</span>團圓加菜<em>年菜・零食自由配</em><small>尚未解鎖</small></button><button disabled><span>2/4–2/10</span>新春好禮<em>簽到＋LINE 轉盤</em><small>尚未解鎖</small></button><button disabled><span>2/11–2/15</span>開工回饋<em>新春獎勵兌換</em><small>尚未解鎖</small></button></nav>
-<div class="stage"><img class="base" src="soundbook/clouds.webp"><img src="soundbook/notes.webp" style="width:25%;left:1%;top:2%;z-index:-1"><img src="soundbook/fire2.webp" style="width:12%;right:4%;top:3%"><div class="copy"><b>1/5–1/19　活動預告</b><h3>買大包，送小包</h3><p>指定飼料買大送小，出門也有隨身包。</p></div><div class="band"><img src="soundbook/fooddog.webp"><img src="soundbook/fooddog.webp"><img src="soundbook/catcloud.webp"></div></div></section><div class="links"><a href="#gift">幸福狗盒</a><i>♪</i><a href="#items">主打商品</a><i>♪</i><a href="#new">新客優惠</a><i>♪</i><a href="#joint">優彈力</a></div>
+<section id="dates"><div class="stage"><img class="base" src="soundbook/clouds.webp"><img src="soundbook/notes.webp" style="width:25%;left:1%;top:2%;z-index:-1"><img src="soundbook/fire2.webp" style="width:12%;right:4%;top:3%"><div class="copy"><b>1/5–1/19　活動預告</b><h3>買大包，送小包</h3><p>指定飼料買大送小，出門也有隨身包。</p></div><div class="band"><img src="soundbook/fooddog.webp"><img src="soundbook/fooddog.webp"><img src="soundbook/catcloud.webp"></div></div><h2>新春四波好康</h2><nav><button disabled><span>1/5–1/19</span>年前囤糧<em>指定飼料買大送小</em><small>尚未解鎖</small></button><button disabled><span>1/20–2/2</span>團圓加菜<em>年菜・零食自由配</em><small>尚未解鎖</small></button><button disabled><span>2/4–2/10</span>新春好禮<em>簽到＋LINE 轉盤</em><small>尚未解鎖</small></button><button disabled><span>2/11–2/15</span>開工回饋<em>新春獎勵兌換</em><small>尚未解鎖</small></button></nav>
+</section><div class="links"><a href="#gift">幸福狗盒</a><i>♪</i><a href="#items">主打商品</a><i>♪</i><a href="#new">新客優惠</a><i>♪</i><a href="#joint">優彈力</a></div>
 <div class="holiday"><section class="gifts" id="gift"><svg class="garland" viewBox="0 0 1000 150" preserveAspectRatio="none" aria-hidden="true"><defs><g id="lantern"><path d="M0-80V85" stroke="#ae231c" stroke-width="3"/><path d="M-5 52H5L8 87H-8Z" fill="#f7ad28"/><ellipse rx="42" ry="36" fill="#ee4731"/><g stroke="#ffb049" fill="none" stroke-width="2"><ellipse rx="28" ry="36"/><ellipse rx="11" ry="36"/></g><path d="M-15-37H15M-15 37H15" stroke="#b82821" stroke-width="8"/><circle cy="48" r="6" fill="#ffe39c"/></g></defs>
 <path d="M-30-10Q500 127 1030-10" fill="none" stroke="#cb653c" stroke-width="2"/><use href="#lantern" transform="translate(72 60) scale(1)"/><use href="#lantern" transform="translate(192 64) scale(0.76)"/><use href="#lantern" transform="translate(305 73) scale(0.54)"/><use href="#lantern" transform="translate(400 77) scale(0.43)"/><use href="#lantern" transform="translate(500 84) scale(0.57)"/><use href="#lantern" transform="translate(600 77) scale(0.43)"/><use href="#lantern" transform="translate(695 73) scale(0.54)"/><use href="#lantern" transform="translate(808 64) scale(0.76)"/><use href="#lantern" transform="translate(928 60) scale(1)"/></svg><img class="giftpic" src="soundbook/gift.png" alt="幸福狗盒插畫示意"><div><small>✦　新春限定・幸福狗盒　✦</small><h3>給牠的第一份年禮</h3><p>拜年帶上幸福狗盒，<br>也替家裡搖尾巴的那位準備一份。</p><button class="pill" onclick="document.querySelector('dialog').showModal()">選購幸福狗盒 →</button></div></section>
 <section class="shop" id="items"><h2 id="shelf">毛孩的補貨清單</h2><div id="products"><a href="https://www.bluebaypetfood.com/products/dog-dryfood-s30-lamb-1500"><img src="https://shoplineimg.com/5d75ea2814d2b000015a9c68/632ee30dbde69287883f805c/750x.jpg?" alt="S30 低敏犬糧">S30 低敏犬糧<span>羊肉南瓜・1.5 kg</span><b>看商品 →</b></a><a href="https://www.bluebaypetfood.com/products/sense-digestive-400"><img src="https://shoplineimg.com/5d75ea2814d2b000015a9c68/686e4c4c1641e900103d0f2b/750x.jpg?" alt="Sense 低敏貓糧">Sense 低敏貓糧<span>田野雞・400 g</span><b>看商品 →</b></a><a href="https://www.bluebaypetfood.com/products/dog-animate-sensitive-skin-care-1500-1"><img src="https://shoplineimg.com/5d75ea2814d2b000015a9c68/6683d48e494323000defa576/750x.jpg?" alt="Animate 無穀犬糧">Animate 無穀犬糧<span>海魚鹿肉・5 kg</span><b>看商品 →</b></a><a href="https://www.bluebaypetfood.com/products/animate-cat-all-1500"><img src="https://shoplineimg.com/5d75ea2814d2b000015a9c68/69c0af2832f2317c9b5c9fd1/750x.png?" alt="Animate 無穀貓糧">Animate 無穀貓糧<span>凍乾鮮糧・1.5 kg</span><b>看商品 →</b></a></div></section>
@@ -97,7 +105,7 @@ function pick(i){
  document.querySelectorAll('.band img').forEach((img,j)=>{if(j<2)img.src='soundbook/'+art[j]+'.webp'})
 }
 function sync(){day=+new Date(Date.now()+28800000).toISOString().slice(0,10).replaceAll('-','')-20270000;if(day===last)return;last=day;tabs.innerHTML=''
- phases.forEach((p,i)=>{let b=document.createElement('button');b.disabled=day<[105,120,204,211][i];b.innerHTML='<span>'+p[0]+'</span>'+p[1]+'<em>'+['指定飼料買大送小','年菜・零食自由配','簽到＋LINE 轉盤','新春獎勵兌換'][i]+'</em><small>'+(b.disabled?'尚未解鎖':day>[119,202,210,215][i]?'已結束':'進行中')+'</small>';b.onclick=()=>pick(i);tabs.append(b)})
+ phases.forEach((p,i)=>{let b=document.createElement('button');b.disabled=day<[105,120,204,211][i];b.innerHTML='<span>'+p[0]+'</span>'+p[1]+'<em>'+['指定飼料買大送小','年菜・零食自由配','簽到＋LINE 轉盤','新春獎勵兌換'][i]+'</em><small>'+(b.disabled?'尚未解鎖':day>[119,202,210,215][i]?'已結束':'進行中')+'</small>';b.onclick=()=>{pick(i);q(".stage").scrollIntoView({block:"center"})};tabs.append(b)})
  pick(day<120?0:day<203?1:day<211?2:3)}
 sync();setInterval(sync,1000);document.addEventListener('visibilitychange',sync)
 </script>
