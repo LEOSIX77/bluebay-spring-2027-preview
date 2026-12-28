@@ -1,13 +1,13 @@
 <!doctype html><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><title>倍力｜新春交響樂</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#e3f1f6;font:700 16px "Noto Sans TC",sans-serif;color:#234a79}main{max-width:1400px;margin:auto;container-type:inline-size;overflow:hidden}header{position:relative;overflow:hidden}img{width:100%;display:block}.phone{display:none}.jump{position:absolute;inset:70% 4% 2% 68%}
+*{box-sizing:border-box}body{margin:0;background:#e3f1f6;font:700 16px "Noto Sans TC",sans-serif;color:#234a79}main{max-width:1400px;margin:auto;container-type:inline-size;overflow:hidden}header{position:relative;overflow:hidden}img{width:100%;display:block}.phone{display:none}
 section{position:relative;text-align:center;background:linear-gradient(#ffedcf,#fff8e2 23%,#fff7df);isolation:isolate;padding:3% 6% 4%}section:before{content:'';position:absolute;inset:0;z-index:-1;opacity:.16;background:url(soundbook/sky.webp) center/cover;mix-blend-mode:soft-light}h2{margin:0;font-size:3.4cqw;letter-spacing:.08em}h2 i{color:#ed7656;font-size:.7em}nav{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3cqw;margin:2.2cqw 0 4cqw;position:relative}button{background:#ece7d9;color:#64656c;border:none;border-radius:48% 50% 42% 45% / 57% 60% 40% 45%;box-shadow:0 5px #d6cdbb;font:700 1.65cqw "Noto Sans TC";padding:1.7cqw .3cqw 1.3cqw}button span,button small{display:block;font-size:1.22cqw}button span{font-family:Georgia;font-size:1.6cqw}button small{margin-top:.45em}button:disabled small:before{content:"";display:inline-block;background:currentColor;width:.85em;height:1em;margin-right:5px;clip-path:polygon(0 40%,12% 40%,12% 20%,30% 0,70% 0,88% 20%,88% 40%,100% 40%,100% 100%,0 100%,0 40%,29% 40%,71% 40%,71% 22%,50% 12%,29% 22%,29% 40%)}button.active{background:#ffda80;color:#974222;box-shadow:0 5px #ff9d57;transform:rotate(-3deg)}button:enabled{cursor:pointer}button:enabled.active{background:#ed705b;color:white;box-shadow:0 5px #bc5543}
 .stage{background:linear-gradient(#a5dfee,#caeced 60%,#ffedd0);position:relative;isolation:isolate;border-radius:50% 48% 0 0/16% 17% 0 0;margin:0 -7% -5%;padding:6% 8% 9%;display:flex;align-items:center;justify-content:center;gap:3%}.stage:before{content:'';position:absolute;inset:0;z-index:-1;background:url(soundbook/sky.webp) center/cover;opacity:.17;border-radius:inherit}.stage>img,.phone img,.spark{position:absolute;pointer-events:none}.base{bottom:0;left:0;z-index:-1}.copy{width:48%;z-index:1}.copy b{color:#fff;background:#ec6955;padding:.35em 1em;border-radius:40px;font-size:1.45cqw}h3{font-size:4.6cqw;line-height:1.2;margin:1.4cqw 0;color:#244778;letter-spacing:-.05em;text-shadow:2px 3px white}.copy p{font-size:1.7cqw;margin:0}.band{width:39%;aspect-ratio:1.55;position:relative}.band img{position:absolute;bottom:0}.band img:first-child{width:57%;left:10%;transform:rotate(-9deg)}.band img:nth-child(2){width:38%;right:5%;transform:rotate(9deg)}.band img:last-child{width:130%;left:-15%;bottom:-19%}.spark{width:6%;left:24%;top:5%}
-@media(max-width:760px){.desktop{display:none}.phone{display:block;position:relative;aspect-ratio:3/4;background:url(soundbook/sky.webp) 42% top/cover}.jump{inset:79% 2% 0 49%}section{padding:6% 5%;background:linear-gradient(#ffebcd,#fff7dc 15%)}h2{font-size:6cqw}.spark{left:8%}nav{grid-template-columns:1fr 1fr;gap:3.5cqw 2cqw;margin:4cqw 0 7cqw}button{font-size:4.1cqw;padding:3.5cqw 0}button span,button small{font-size:3.2cqw}.stage{display:block;padding:11% 0 16%;border-radius:50% 50% 0 0/9% 9% 0 0}.copy{width:100%;position:relative}.copy b{font-size:3.4cqw}.copy p{font-size:4cqw}h3{font-size:9cqw;margin:3cqw 0}.band{width:62%;margin:5% auto 0}.base{width:150%;left:-22%}}
+@media(max-width:760px){.desktop{display:none}.phone{display:block;position:relative;aspect-ratio:3/4;background:url(soundbook/sky.webp) 42% top/cover}section{padding:6% 5%;background:linear-gradient(#ffebcd,#fff7dc 15%)}h2{font-size:6cqw}.spark{left:8%}nav{grid-template-columns:1fr 1fr;gap:3.5cqw 2cqw;margin:4cqw 0 7cqw}button{font-size:4.1cqw;padding:3.5cqw 0}button span,button small{font-size:3.2cqw}.stage{display:block;padding:11% 0 16%;border-radius:50% 50% 0 0/9% 9% 0 0}.copy{width:100%;position:relative}.copy b{font-size:3.4cqw}.copy p{font-size:4cqw}h3{font-size:9cqw;margin:3cqw 0}.band{width:62%;margin:5% auto 0}.base{width:150%;left:-22%}}
 header:after{content:"";position:absolute;bottom:-1px;left:0;width:100%;height:5%;background:linear-gradient(transparent,#ffedcf);pointer-events:none}button small{margin-top:.18em}button em{display:block;font-style:normal;font-size:1.18cqw}button{line-height:1.5}@media(max-width:760px){button em{font-size:3cqw}button{padding-block:3cqw}nav{gap:4cqw 2cqw}.band img:last-child{bottom:-26%}}
 
-header .jump{z-index:2}
-.bb-art{position:absolute;inset:0;pointer-events:none;visibility:hidden}
+
+.bb-art{position:absolute;inset:0;pointer-events:none;visibility:visible}
 .bb-art.ready{visibility:visible}
 .bb-art img{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:auto}
 .bb-art .h-sky{inset:0;width:100%;height:100%;object-fit:cover;object-position:42% top}
@@ -25,8 +25,11 @@ header .jump{z-index:2}
 @keyframes bbDrift{50%{transform:translate(.74cqw,-.28cqw)}}
 @keyframes bbGlimmer{to{opacity:.45;transform:scale(.83)}}
 .bb-art.paused img{animation-play-state:paused!important}
-@media(prefers-reduced-motion:reduce){.bb-art.ready{visibility:hidden}.bb-art.ready img{animation:none}}
-</style>
+@media(prefers-reduced-motion:reduce){.bb-art.ready img{animation:none!important}}
+header{aspect-ratio:3508/1547;background:#ffedcf}
+.bb-art :is(.h-clouds,.h-dogcloud,.h-catcloud){filter:url(#cloud-fill)}
+@media(max-width:760px){header{aspect-ratio:3/4}header:after{display:block;height:7%;background:linear-gradient(transparent,#ffedcf)}}
+@media(min-width:761px){.bb-art :is(.h-year,.h-title,.h-subtitle,.h-spark1,.h-spark2,.h-fire2){top:calc(var(--y) - 10%)}}</style>
 <style>
 html{scroll-behavior:smooth}main{background:#fff5d9}a{text-decoration:none;color:inherit}header:after{display:none}button:enabled{transition:transform .25s}button:enabled:hover{transform:translateY(-4px)}
 #dates{padding-bottom:0}#dates .stage{margin-bottom:0;transition:background .5s}.stage[data-song="1"]{background:linear-gradient(#ffc785,#ffe6bf)}.stage[data-song="2"]{background:linear-gradient(#f68d82,#ffdebf)}.stage[data-song="3"]{background:linear-gradient(#a6dbbd,#eaf3cc)}.stage[data-song="2"] .band img:nth-child(2){left:55%;top:4%}
@@ -45,11 +48,17 @@ dialog{border:0;border-radius:26px;background:#fff7db;color:#29497b;text-align:c
 @media(max-width:760px){
 .links{font-size:3.4cqw;padding:3% 0 6%;gap:1%}.links a{padding:3px}.links i{font-size:3cqw}
 section:not(#dates){padding:8% 5%}.gifts{flex-direction:column}.gifts .art{width:81%;margin:2% 0 7%}.gifts h3,.joint h3{font-size:6.6cqw;margin:2cqw 0}.gifts small,.joint small{font-size:3.45cqw}.gifts p,.joint p{font-size:3.85cqw}.pill{font-size:4cqw;margin-top:1em}.shop{border-radius:50% 50% 0 0/4% 4% 0 0}.shop:after,.new:after{left:8%;top:5cqw;font-size:7cqw}#products{grid-template-columns:1fr 1fr;gap:4cqw;margin:6% 0 4%}#products a{font-size:3.9cqw}#products b{font-size:3.6cqw;padding:.5em}#products a:before{font-size:6cqw}#products a:nth-child(2n){top:2.5cqw}.tickets{margin:6% 0}.tickets a{font-size:3.5cqw;padding:4% 0}.tickets strong{font-size:4.3cqw}.tickets em{font-size:8cqw}.joint{gap:2%}.joint img{width:40%;border-width:4px}.joint h3{font-size:5.7cqw}.joint .pill{font-size:3.5cqw}.finale{min-height:55cqw}.finale h2{font-size:5.4cqw;top:-13cqw}.finale img{width:37%;left:12%}.finale img+img{width:33%;right:11%}.finale .fire{bottom:46%;left:3%;width:30%}.finale .fire.two{bottom:50%;left:76%;width:21%}footer{padding:7%}}
-</style>
+header{aspect-ratio:3508/1547;background:#ffedcf}
+.bb-art :is(.h-clouds,.h-dogcloud,.h-catcloud){filter:url(#cloud-fill)}
+@media(max-width:760px){header{aspect-ratio:3/4}header:after{display:block;height:7%;background:linear-gradient(transparent,#ffedcf)}}
+@media(min-width:761px){.bb-art :is(.h-year,.h-title,.h-subtitle,.h-spark1,.h-spark2,.h-fire2){top:calc(var(--y) - 10%)}}</style>
 <style>
 #products a:before{top:-5%;left:0}.finale .mist{width:70%;left:-8%;bottom:-7%;max-height:12cqw}.finale:after{content:"";position:absolute;inset:auto -9% -7% auto;width:65%;height:40%;background:url(soundbook/dogcloud.webp) center bottom/100% 100% no-repeat}.finale h2{color:#163d70;text-shadow:0 2px #fff9da}.finale{overflow:hidden}.shop:before{border-radius:inherit}section:not(#dates):before{mask-image:linear-gradient(transparent,#000 30%,#000 70%,transparent)}
 @media(max-width:760px){.finale h2{top:-17cqw}.finale:after{height:25%}.finale .mist{max-height:15cqw}#products a:before{top:-3%}nav button small,.links{font-size:3.5cqw}}
-</style>
+header{aspect-ratio:3508/1547;background:#ffedcf}
+.bb-art :is(.h-clouds,.h-dogcloud,.h-catcloud){filter:url(#cloud-fill)}
+@media(max-width:760px){header{aspect-ratio:3/4}header:after{display:block;height:7%;background:linear-gradient(transparent,#ffedcf)}}
+@media(min-width:761px){.bb-art :is(.h-year,.h-title,.h-subtitle,.h-spark1,.h-spark2,.h-fire2){top:calc(var(--y) - 10%)}}</style>
 <style>
 .links{margin-bottom:-1px}.links i{font-size:0}.links i:before{content:'◆';font-size:10px}
 .holiday{position:relative;isolation:isolate;background:#b32828;overflow:hidden}
@@ -75,11 +84,17 @@ section:not(#dates){padding:8% 5%}.gifts{flex-direction:column}.gifts .art{width
 .seal{position:absolute;left:52%;top:55%;transform:translate(-50%,-50%) rotate(-7deg);color:#b8281c;font:900 6cqw "Noto Serif TC",serif}
 footer{background:#851725;color:#fff1ce;margin-top:-1px}
 @media(max-width:760px){.holiday .gifts{padding:23% 5% 12%}.garland{height:26cqw;width:132%;left:-16%}.gifts:after{inset:14% -20% -10%;border-radius:50% 50% 0 0/19% 19% 0 0}.holiday .gifts .art{width:68%;margin:4% 0 5%}.holiday .shop{padding:11% 5% 9%;border-radius:50% 50% 0 0/5% 5% 0 0}#products a:before{font-size:3.4cqw}.holiday .shop:after{top:9cqw}.holiday .joint{padding:15% 5% 5%}.holiday .finale{min-height:51cqw}.holiday .finale h2{font-size:5cqw;top:-16cqw}.seal{font-size:9cqw}.holiday .finale .fire{left:12%;bottom:45%}}
-</style>
+header{aspect-ratio:3508/1547;background:#ffedcf}
+.bb-art :is(.h-clouds,.h-dogcloud,.h-catcloud){filter:url(#cloud-fill)}
+@media(max-width:760px){header{aspect-ratio:3/4}header:after{display:block;height:7%;background:linear-gradient(transparent,#ffedcf)}}
+@media(min-width:761px){.bb-art :is(.h-year,.h-title,.h-subtitle,.h-spark1,.h-spark2,.h-fire2){top:calc(var(--y) - 10%)}}</style>
 <style>
 .holiday .gifts{padding-top:17%}.garland{height:11cqw}.holiday .finale h2{top:-12.8cqw}.seal{top:53%;left:52.3%}.holiday .joint{padding-top:11%}.holiday .finale .fire{left:15%;bottom:34%}.holiday .finale .fire.two{left:70%;bottom:35%}
 @media(max-width:760px){.holiday .gifts{padding-top:30%}.garland{height:22cqw}.holiday .joint{padding-top:22%}.holiday .finale h2{top:-20cqw}.holiday .finale .fire{left:8%;bottom:36%}.holiday .finale .fire.two{left:70%;bottom:37%}}
-</style>
+header{aspect-ratio:3508/1547;background:#ffedcf}
+.bb-art :is(.h-clouds,.h-dogcloud,.h-catcloud){filter:url(#cloud-fill)}
+@media(max-width:760px){header{aspect-ratio:3/4}header:after{display:block;height:7%;background:linear-gradient(transparent,#ffedcf)}}
+@media(min-width:761px){.bb-art :is(.h-year,.h-title,.h-subtitle,.h-spark1,.h-spark2,.h-fire2){top:calc(var(--y) - 10%)}}</style>
 <style>
 
 #dates{padding-top:0;background:linear-gradient(#ffedce 60%,#ffd092)}
@@ -476,12 +491,15 @@ footer{background:#85151a}
 #dates nav{margin-top:10cqw}
 #dates .copy b{font-size:3.65cqw}
 }
-</style><main><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="cloud-fill" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.5" result="soft"/><feComponentTransfer in="soft" result="mask"><feFuncA type="linear" slope="5" intercept="-0.32"/></feComponentTransfer><feFlood flood-color="#ffe4c5" result="cream"/><feComposite in="cream" in2="mask" operator="in" result="solid"/><feMerge><feMergeNode in="solid"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs></svg><header><picture><source media="(max-width:760px)" srcset="soundbook/phone.jpg"><img src="soundbook/desktop.jpg" alt="倍力 2027 新春交響樂，四波好康過好年"></picture><div aria-hidden="true" class="bb-art"><img class="h-sky" alt="" src="soundbook/sky.webp" style="--x:0.0000%;--y:0.0000%;--w:100.0000%;--mx:0%;--my:0%;--mw:0%">
-<img class="h-clouds" alt="" src="soundbook/clouds.webp" style="--x:0.0000%;--y:37.3626%;--w:100.0000%;--mx:-43%;--my:64%;--mw:184%">
-<img class="h-dog" alt="" src="soundbook/dog.webp" style="--x:74.4584%;--y:25.2747%;--w:16.1060%;--mx:61%;--my:52%;--mw:31%">
-<img class="h-cat" alt="" src="soundbook/cat.webp" style="--x:47.4914%;--y:50.2262%;--w:17.8734%;--mx:10%;--my:62%;--mw:38%">
-<img class="h-catcloud" alt="" src="soundbook/catcloud.webp" style="--x:39.0536%;--y:80.4783%;--w:27.4800%;--mx:-7%;--my:84%;--mw:64%">
-<img class="h-dogcloud" alt="" src="soundbook/dogcloud.webp" style="--x:69.8404%;--y:58.2418%;--w:17.4458%;--mx:55%;--my:72%;--mw:43%">
+header{aspect-ratio:3508/1547;background:#ffedcf}
+.bb-art :is(.h-clouds,.h-dogcloud,.h-catcloud){filter:url(#cloud-fill)}
+@media(max-width:760px){header{aspect-ratio:3/4}header:after{display:block;height:7%;background:linear-gradient(transparent,#ffedcf)}}
+@media(min-width:761px){.bb-art :is(.h-year,.h-title,.h-subtitle,.h-spark1,.h-spark2,.h-fire2){top:calc(var(--y) - 10%)}}</style><main><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="cloud-fill" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.5" result="soft"/><feComponentTransfer in="soft" result="mask"><feFuncA type="linear" slope="5" intercept="-0.32"/></feComponentTransfer><feFlood flood-color="#ffe4c5" result="cream"/><feComposite in="cream" in2="mask" operator="in" result="solid"/><feMerge><feMergeNode in="solid"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs></svg><header role="img" aria-label="倍力 2027 新春交響樂，四波好康過好年"><div aria-hidden="true" class="bb-art"><img class="h-sky" alt="" src="soundbook/sky.webp" style="--x:0.0000%;--y:0.0000%;--w:100.0000%;--mx:0%;--my:0%;--mw:0%">
+<img class="h-clouds" alt="" src="soundbook/clouds.webp" style="--x:0.0000%;--y:37.3626%;--w:100.0000%;--mx:-43%;--my:62%;--mw:192%">
+<img class="h-dog" alt="" src="soundbook/dog.webp" style="--x:74.4584%;--y:25.2747%;--w:16.1060%;--mx:55%;--my:55%;--mw:33%">
+<img class="h-cat" alt="" src="soundbook/cat.webp" style="--x:47.4914%;--y:50.2262%;--w:17.8734%;--mx:13%;--my:63%;--mw:38%">
+<img class="h-catcloud" alt="" src="soundbook/catcloud.webp" style="--x:39.0536%;--y:80.4783%;--w:27.4800%;--mx:0%;--my:82%;--mw:66%">
+<img class="h-dogcloud" alt="" src="soundbook/dogcloud.webp" style="--x:69.8404%;--y:58.2418%;--w:17.4458%;--mx:48%;--my:76%;--mw:51%">
 <img class="h-fire4" alt="" src="soundbook/fire4.webp" style="--x:85.6043%;--y:11.3122%;--w:14.4242%;--mx:76%;--my:2%;--mw:26%">
 <img class="h-fire3" alt="" src="soundbook/fire3.webp" style="--x:62.5713%;--y:6.1409%;--w:18.0160%;--mx:48%;--my:37%;--mw:23%">
 <img class="h-fire2" alt="" src="soundbook/fire2.webp" style="--x:40.4219%;--y:27.1493%;--w:8.4949%;--mx:3%;--my:43%;--mw:16%">
@@ -492,9 +510,9 @@ footer{background:#85151a}
 <img class="h-subtitle" alt="" src="soundbook/subtitle.webp" style="--x:12.5998%;--y:70.4590%;--w:27.6511%;--mx:20%;--my:42%;--mw:60%">
 <img class="h-dots" alt="" src="soundbook/dots.webp" style="--x:5.4447%;--y:44.8610%;--w:88.1414%;--mx:0%;--my:0%;--mw:0%">
 <img class="h-ribbon" alt="" src="soundbook/ribbon.webp" style="--x:44.6978%;--y:35.7466%;--w:54.0764%;--mx:6%;--my:58%;--mw:108%">
-<img class="h-notes" alt="" src="soundbook/notes.webp" style="--x:63.5975%;--y:50.8727%;--w:33.9510%;--mx:43%;--my:76%;--mw:54%">
+<img class="h-notes" alt="" src="soundbook/notes.webp" style="--x:63.5975%;--y:50.8727%;--w:33.9510%;--mx:42%;--my:79%;--mw:55%">
 <img class="h-year" alt="" src="soundbook/year.webp" style="--x:13.6830%;--y:26.6968%;--w:25.5701%;--mx:21%;--my:7%;--mw:58%">
-<img class="h-cta" alt="" src="soundbook/cta.webp" style="--x:75.9692%;--y:80.8016%;--w:18.8712%;--mx:52%;--my:85%;--mw:43%">
+
 </div><script>
 (()=>{
  const art=document.querySelector('.bb-art');
@@ -502,9 +520,9 @@ footer{background:#85151a}
  Promise.all([...art.children].map(i=>i.decode())).then(()=>{
  art.classList.add('ready');
  new IntersectionObserver(([entry])=>art.classList.toggle('paused',!entry.isIntersecting)).observe(art);
- }).catch(()=>art.remove());
+ }).catch(()=>{});
 })();
-</script><a class="jump" href="#dates" aria-label="前往逛逛"></a></header>
+</script></header>
 <section id="dates"><div id="offer" class="stage" data-song="0"><img class="base" src="soundbook/clouds.webp"><img src="soundbook/notes.webp" style="width:19%;left:0%;top:2%;z-index:-1"><img src="soundbook/fire2.webp" style="width:12%;right:4%;top:3%"><div class="copy" aria-live="polite"><b>1/5–1/19　活動預告</b><h3>買大包，送小包</h3><p>指定飼料買大包，送 400g 隨身包。</p><a class="shopgo" href="https://www.bluebaypetfood.com/categories/dog-dryfood-s30">選購 S30 低敏犬糧 →</a></div><div class="band"><img src="soundbook/fooddog.webp"><img src="soundbook/fooddog.webp"><span class="small400" role="img" aria-label="雞肉燕麥 400g 隨身包"></span><img src="soundbook/catcloud.webp"></div></div><div class="waves"><h2>新春四波好康<span class="hornline" aria-hidden="true"></span></h2><nav><button disabled><span>1/5–1/19</span>年前囤糧<em>指定飼料買大送小</em><small>尚未解鎖</small></button><button disabled><span>1/20–2/2</span>團圓加菜<em>新品零食・羊年澎派包</em><small>尚未解鎖</small></button><button disabled><span>2/4–2/10</span>新春好禮<em>簽到＋LINE 轉盤</em><small>尚未解鎖</small></button><button disabled><span>2/11–2/15</span>開工回饋<em>點數回饋 8% 起</em><small>尚未解鎖</small></button></nav></div>
 </section>
 <div class="holiday"><div class="walk"><section class="gifts" id="gift"><svg class="garland" viewBox="0 0 1000 150" preserveAspectRatio="none" aria-hidden="true"><defs><g id="lantern"><path d="M0-80V85" stroke="#ae231c" stroke-width="3"/><path d="M-5 52H5L8 87H-8Z" fill="#f7ad28"/><ellipse rx="42" ry="36" fill="#ee4731"/><g stroke="#ffb049" fill="none" stroke-width="2"><ellipse rx="28" ry="36"/><ellipse rx="11" ry="36"/></g><path d="M-15-37H15M-15 37H15" stroke="#b82821" stroke-width="8"/><circle cy="48" r="6" fill="#ffe39c"/></g></defs>
