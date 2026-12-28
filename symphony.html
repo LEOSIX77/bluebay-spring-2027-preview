@@ -29,7 +29,17 @@ header:after{content:"";position:absolute;bottom:-1px;left:0;width:100%;height:5
 header{aspect-ratio:3508/1547;background:#ffedcf}
 .bb-art :is(.h-clouds,.h-dogcloud,.h-catcloud){filter:url(#cloud-fill)}
 @media(max-width:760px){header{aspect-ratio:3/4}header:after{display:block;height:7%;background:linear-gradient(transparent,#ffedcf)}}
-@media(min-width:761px){.bb-art :is(.h-year,.h-title,.h-subtitle,.h-spark1,.h-spark2,.h-fire2){top:calc(var(--y) - 10%)}}</style>
+@media(min-width:761px){.bb-art :is(.h-year,.h-title,.h-subtitle,.h-spark1,.h-spark2,.h-fire2){top:calc(var(--y) - 10%)}}
+header:after{display:block;height:8%;background:linear-gradient(transparent,#ffedce)}
+#dates .spring-frame{position:absolute;inset:1.2cqw 2.1cqw 1.45cqw;pointer-events:none;z-index:4;border:clamp(22px,3.2cqw,45px) solid transparent;border-image:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWpvaW49Im1pdGVyIj48cGF0aCBzdHJva2U9IiNhZTU1MTkiIHN0cm9rZS13aWR0aD0iNiIgZD0iTTIwIDRIMTAwVjIwSDExNlYxMDBIMTAwVjExNkgyMFYxMDBINFYyMEgyMFoiLz48cGF0aCBzdHJva2U9IiNmZmNmNjkiIHN0cm9rZS13aWR0aD0iNCIgZD0iTTIwIDRIMTAwVjIwSDExNlYxMDBIMTAwVjExNkgyMFYxMDBINFYyMEgyMFoiLz48cGF0aCBzdHJva2U9IiNmZmYwYWQiIHN0cm9rZS13aWR0aD0iMiIgZD0iTTI4IDEySDkyVjI4SDEwOFY5Mkg5MlYxMDhIMjhWOTJIMTJWMjhIMjhaIi8+PC9zdmc+) 40 stretch;filter:drop-shadow(0 2px 2px #85230530)}
+#dates nav{padding-bottom:5.4cqw}
+#dates .stage{mask-image:linear-gradient(transparent,#000 10cqw)}
+@media(max-width:760px){
+#dates .spring-frame{inset:2cqw 1.6cqw 2cqw}
+#dates nav{margin-inline:1.5cqw;padding-bottom:9cqw}
+#dates .stage{padding-top:13%;mask-image:linear-gradient(transparent,#000 12cqw)}
+}
+</style>
 <style>
 html{scroll-behavior:smooth}main{background:#fff5d9}a{text-decoration:none;color:inherit}header:after{display:none}button:enabled{transition:transform .25s}button:enabled:hover{transform:translateY(-4px)}
 #dates{padding-bottom:0}#dates .stage{margin-bottom:0;transition:background .5s}.stage[data-song="1"]{background:linear-gradient(#ffc785,#ffe6bf)}.stage[data-song="2"]{background:linear-gradient(#f68d82,#ffdebf)}.stage[data-song="3"]{background:linear-gradient(#a6dbbd,#eaf3cc)}.stage[data-song="2"] .band img:nth-child(2){left:55%;top:4%}
@@ -51,14 +61,34 @@ section:not(#dates){padding:8% 5%}.gifts{flex-direction:column}.gifts .art{width
 header{aspect-ratio:3508/1547;background:#ffedcf}
 .bb-art :is(.h-clouds,.h-dogcloud,.h-catcloud){filter:url(#cloud-fill)}
 @media(max-width:760px){header{aspect-ratio:3/4}header:after{display:block;height:7%;background:linear-gradient(transparent,#ffedcf)}}
-@media(min-width:761px){.bb-art :is(.h-year,.h-title,.h-subtitle,.h-spark1,.h-spark2,.h-fire2){top:calc(var(--y) - 10%)}}</style>
+@media(min-width:761px){.bb-art :is(.h-year,.h-title,.h-subtitle,.h-spark1,.h-spark2,.h-fire2){top:calc(var(--y) - 10%)}}
+header:after{display:block;height:8%;background:linear-gradient(transparent,#ffedce)}
+#dates .spring-frame{position:absolute;inset:1.2cqw 2.1cqw 1.45cqw;pointer-events:none;z-index:4;border:clamp(22px,3.2cqw,45px) solid transparent;border-image:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWpvaW49Im1pdGVyIj48cGF0aCBzdHJva2U9IiNhZTU1MTkiIHN0cm9rZS13aWR0aD0iNiIgZD0iTTIwIDRIMTAwVjIwSDExNlYxMDBIMTAwVjExNkgyMFYxMDBINFYyMEgyMFoiLz48cGF0aCBzdHJva2U9IiNmZmNmNjkiIHN0cm9rZS13aWR0aD0iNCIgZD0iTTIwIDRIMTAwVjIwSDExNlYxMDBIMTAwVjExNkgyMFYxMDBINFYyMEgyMFoiLz48cGF0aCBzdHJva2U9IiNmZmYwYWQiIHN0cm9rZS13aWR0aD0iMiIgZD0iTTI4IDEySDkyVjI4SDEwOFY5Mkg5MlYxMDhIMjhWOTJIMTJWMjhIMjhaIi8+PC9zdmc+) 40 stretch;filter:drop-shadow(0 2px 2px #85230530)}
+#dates nav{padding-bottom:5.4cqw}
+#dates .stage{mask-image:linear-gradient(transparent,#000 10cqw)}
+@media(max-width:760px){
+#dates .spring-frame{inset:2cqw 1.6cqw 2cqw}
+#dates nav{margin-inline:1.5cqw;padding-bottom:9cqw}
+#dates .stage{padding-top:13%;mask-image:linear-gradient(transparent,#000 12cqw)}
+}
+</style>
 <style>
 #products a:before{top:-5%;left:0}.finale .mist{width:70%;left:-8%;bottom:-7%;max-height:12cqw}.finale:after{content:"";position:absolute;inset:auto -9% -7% auto;width:65%;height:40%;background:url(soundbook/dogcloud.webp) center bottom/100% 100% no-repeat}.finale h2{color:#163d70;text-shadow:0 2px #fff9da}.finale{overflow:hidden}.shop:before{border-radius:inherit}section:not(#dates):before{mask-image:linear-gradient(transparent,#000 30%,#000 70%,transparent)}
 @media(max-width:760px){.finale h2{top:-17cqw}.finale:after{height:25%}.finale .mist{max-height:15cqw}#products a:before{top:-3%}nav button small,.links{font-size:3.5cqw}}
 header{aspect-ratio:3508/1547;background:#ffedcf}
 .bb-art :is(.h-clouds,.h-dogcloud,.h-catcloud){filter:url(#cloud-fill)}
 @media(max-width:760px){header{aspect-ratio:3/4}header:after{display:block;height:7%;background:linear-gradient(transparent,#ffedcf)}}
-@media(min-width:761px){.bb-art :is(.h-year,.h-title,.h-subtitle,.h-spark1,.h-spark2,.h-fire2){top:calc(var(--y) - 10%)}}</style>
+@media(min-width:761px){.bb-art :is(.h-year,.h-title,.h-subtitle,.h-spark1,.h-spark2,.h-fire2){top:calc(var(--y) - 10%)}}
+header:after{display:block;height:8%;background:linear-gradient(transparent,#ffedce)}
+#dates .spring-frame{position:absolute;inset:1.2cqw 2.1cqw 1.45cqw;pointer-events:none;z-index:4;border:clamp(22px,3.2cqw,45px) solid transparent;border-image:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWpvaW49Im1pdGVyIj48cGF0aCBzdHJva2U9IiNhZTU1MTkiIHN0cm9rZS13aWR0aD0iNiIgZD0iTTIwIDRIMTAwVjIwSDExNlYxMDBIMTAwVjExNkgyMFYxMDBINFYyMEgyMFoiLz48cGF0aCBzdHJva2U9IiNmZmNmNjkiIHN0cm9rZS13aWR0aD0iNCIgZD0iTTIwIDRIMTAwVjIwSDExNlYxMDBIMTAwVjExNkgyMFYxMDBINFYyMEgyMFoiLz48cGF0aCBzdHJva2U9IiNmZmYwYWQiIHN0cm9rZS13aWR0aD0iMiIgZD0iTTI4IDEySDkyVjI4SDEwOFY5Mkg5MlYxMDhIMjhWOTJIMTJWMjhIMjhaIi8+PC9zdmc+) 40 stretch;filter:drop-shadow(0 2px 2px #85230530)}
+#dates nav{padding-bottom:5.4cqw}
+#dates .stage{mask-image:linear-gradient(transparent,#000 10cqw)}
+@media(max-width:760px){
+#dates .spring-frame{inset:2cqw 1.6cqw 2cqw}
+#dates nav{margin-inline:1.5cqw;padding-bottom:9cqw}
+#dates .stage{padding-top:13%;mask-image:linear-gradient(transparent,#000 12cqw)}
+}
+</style>
 <style>
 .links{margin-bottom:-1px}.links i{font-size:0}.links i:before{content:'◆';font-size:10px}
 .holiday{position:relative;isolation:isolate;background:#b32828;overflow:hidden}
@@ -87,14 +117,34 @@ footer{background:#851725;color:#fff1ce;margin-top:-1px}
 header{aspect-ratio:3508/1547;background:#ffedcf}
 .bb-art :is(.h-clouds,.h-dogcloud,.h-catcloud){filter:url(#cloud-fill)}
 @media(max-width:760px){header{aspect-ratio:3/4}header:after{display:block;height:7%;background:linear-gradient(transparent,#ffedcf)}}
-@media(min-width:761px){.bb-art :is(.h-year,.h-title,.h-subtitle,.h-spark1,.h-spark2,.h-fire2){top:calc(var(--y) - 10%)}}</style>
+@media(min-width:761px){.bb-art :is(.h-year,.h-title,.h-subtitle,.h-spark1,.h-spark2,.h-fire2){top:calc(var(--y) - 10%)}}
+header:after{display:block;height:8%;background:linear-gradient(transparent,#ffedce)}
+#dates .spring-frame{position:absolute;inset:1.2cqw 2.1cqw 1.45cqw;pointer-events:none;z-index:4;border:clamp(22px,3.2cqw,45px) solid transparent;border-image:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWpvaW49Im1pdGVyIj48cGF0aCBzdHJva2U9IiNhZTU1MTkiIHN0cm9rZS13aWR0aD0iNiIgZD0iTTIwIDRIMTAwVjIwSDExNlYxMDBIMTAwVjExNkgyMFYxMDBINFYyMEgyMFoiLz48cGF0aCBzdHJva2U9IiNmZmNmNjkiIHN0cm9rZS13aWR0aD0iNCIgZD0iTTIwIDRIMTAwVjIwSDExNlYxMDBIMTAwVjExNkgyMFYxMDBINFYyMEgyMFoiLz48cGF0aCBzdHJva2U9IiNmZmYwYWQiIHN0cm9rZS13aWR0aD0iMiIgZD0iTTI4IDEySDkyVjI4SDEwOFY5Mkg5MlYxMDhIMjhWOTJIMTJWMjhIMjhaIi8+PC9zdmc+) 40 stretch;filter:drop-shadow(0 2px 2px #85230530)}
+#dates nav{padding-bottom:5.4cqw}
+#dates .stage{mask-image:linear-gradient(transparent,#000 10cqw)}
+@media(max-width:760px){
+#dates .spring-frame{inset:2cqw 1.6cqw 2cqw}
+#dates nav{margin-inline:1.5cqw;padding-bottom:9cqw}
+#dates .stage{padding-top:13%;mask-image:linear-gradient(transparent,#000 12cqw)}
+}
+</style>
 <style>
 .holiday .gifts{padding-top:17%}.garland{height:11cqw}.holiday .finale h2{top:-12.8cqw}.seal{top:53%;left:52.3%}.holiday .joint{padding-top:11%}.holiday .finale .fire{left:15%;bottom:34%}.holiday .finale .fire.two{left:70%;bottom:35%}
 @media(max-width:760px){.holiday .gifts{padding-top:30%}.garland{height:22cqw}.holiday .joint{padding-top:22%}.holiday .finale h2{top:-20cqw}.holiday .finale .fire{left:8%;bottom:36%}.holiday .finale .fire.two{left:70%;bottom:37%}}
 header{aspect-ratio:3508/1547;background:#ffedcf}
 .bb-art :is(.h-clouds,.h-dogcloud,.h-catcloud){filter:url(#cloud-fill)}
 @media(max-width:760px){header{aspect-ratio:3/4}header:after{display:block;height:7%;background:linear-gradient(transparent,#ffedcf)}}
-@media(min-width:761px){.bb-art :is(.h-year,.h-title,.h-subtitle,.h-spark1,.h-spark2,.h-fire2){top:calc(var(--y) - 10%)}}</style>
+@media(min-width:761px){.bb-art :is(.h-year,.h-title,.h-subtitle,.h-spark1,.h-spark2,.h-fire2){top:calc(var(--y) - 10%)}}
+header:after{display:block;height:8%;background:linear-gradient(transparent,#ffedce)}
+#dates .spring-frame{position:absolute;inset:1.2cqw 2.1cqw 1.45cqw;pointer-events:none;z-index:4;border:clamp(22px,3.2cqw,45px) solid transparent;border-image:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWpvaW49Im1pdGVyIj48cGF0aCBzdHJva2U9IiNhZTU1MTkiIHN0cm9rZS13aWR0aD0iNiIgZD0iTTIwIDRIMTAwVjIwSDExNlYxMDBIMTAwVjExNkgyMFYxMDBINFYyMEgyMFoiLz48cGF0aCBzdHJva2U9IiNmZmNmNjkiIHN0cm9rZS13aWR0aD0iNCIgZD0iTTIwIDRIMTAwVjIwSDExNlYxMDBIMTAwVjExNkgyMFYxMDBINFYyMEgyMFoiLz48cGF0aCBzdHJva2U9IiNmZmYwYWQiIHN0cm9rZS13aWR0aD0iMiIgZD0iTTI4IDEySDkyVjI4SDEwOFY5Mkg5MlYxMDhIMjhWOTJIMTJWMjhIMjhaIi8+PC9zdmc+) 40 stretch;filter:drop-shadow(0 2px 2px #85230530)}
+#dates nav{padding-bottom:5.4cqw}
+#dates .stage{mask-image:linear-gradient(transparent,#000 10cqw)}
+@media(max-width:760px){
+#dates .spring-frame{inset:2cqw 1.6cqw 2cqw}
+#dates nav{margin-inline:1.5cqw;padding-bottom:9cqw}
+#dates .stage{padding-top:13%;mask-image:linear-gradient(transparent,#000 12cqw)}
+}
+</style>
 <style>
 
 #dates{padding-top:0;background:linear-gradient(#ffedce 60%,#ffd092)}
@@ -494,7 +544,17 @@ footer{background:#85151a}
 header{aspect-ratio:3508/1547;background:#ffedcf}
 .bb-art :is(.h-clouds,.h-dogcloud,.h-catcloud){filter:url(#cloud-fill)}
 @media(max-width:760px){header{aspect-ratio:3/4}header:after{display:block;height:7%;background:linear-gradient(transparent,#ffedcf)}}
-@media(min-width:761px){.bb-art :is(.h-year,.h-title,.h-subtitle,.h-spark1,.h-spark2,.h-fire2){top:calc(var(--y) - 10%)}}</style><main><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="cloud-fill" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.5" result="soft"/><feComponentTransfer in="soft" result="mask"><feFuncA type="linear" slope="5" intercept="-0.32"/></feComponentTransfer><feFlood flood-color="#ffe4c5" result="cream"/><feComposite in="cream" in2="mask" operator="in" result="solid"/><feMerge><feMergeNode in="solid"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs></svg><header role="img" aria-label="倍力 2027 新春交響樂，四波好康過好年"><div aria-hidden="true" class="bb-art"><img class="h-sky" alt="" src="soundbook/sky.webp" style="--x:0.0000%;--y:0.0000%;--w:100.0000%;--mx:0%;--my:0%;--mw:0%">
+@media(min-width:761px){.bb-art :is(.h-year,.h-title,.h-subtitle,.h-spark1,.h-spark2,.h-fire2){top:calc(var(--y) - 10%)}}
+header:after{display:block;height:8%;background:linear-gradient(transparent,#ffedce)}
+#dates .spring-frame{position:absolute;inset:1.2cqw 2.1cqw 1.45cqw;pointer-events:none;z-index:4;border:clamp(22px,3.2cqw,45px) solid transparent;border-image:url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjAiIGhlaWdodD0iMTIwIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWpvaW49Im1pdGVyIj48cGF0aCBzdHJva2U9IiNhZTU1MTkiIHN0cm9rZS13aWR0aD0iNiIgZD0iTTIwIDRIMTAwVjIwSDExNlYxMDBIMTAwVjExNkgyMFYxMDBINFYyMEgyMFoiLz48cGF0aCBzdHJva2U9IiNmZmNmNjkiIHN0cm9rZS13aWR0aD0iNCIgZD0iTTIwIDRIMTAwVjIwSDExNlYxMDBIMTAwVjExNkgyMFYxMDBINFYyMEgyMFoiLz48cGF0aCBzdHJva2U9IiNmZmYwYWQiIHN0cm9rZS13aWR0aD0iMiIgZD0iTTI4IDEySDkyVjI4SDEwOFY5Mkg5MlYxMDhIMjhWOTJIMTJWMjhIMjhaIi8+PC9zdmc+) 40 stretch;filter:drop-shadow(0 2px 2px #85230530)}
+#dates nav{padding-bottom:5.4cqw}
+#dates .stage{mask-image:linear-gradient(transparent,#000 10cqw)}
+@media(max-width:760px){
+#dates .spring-frame{inset:2cqw 1.6cqw 2cqw}
+#dates nav{margin-inline:1.5cqw;padding-bottom:9cqw}
+#dates .stage{padding-top:13%;mask-image:linear-gradient(transparent,#000 12cqw)}
+}
+</style><main><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="cloud-fill" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.5" result="soft"/><feComponentTransfer in="soft" result="mask"><feFuncA type="linear" slope="5" intercept="-0.32"/></feComponentTransfer><feFlood flood-color="#ffe4c5" result="cream"/><feComposite in="cream" in2="mask" operator="in" result="solid"/><feMerge><feMergeNode in="solid"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs></svg><header role="img" aria-label="倍力 2027 新春交響樂，四波好康過好年"><div aria-hidden="true" class="bb-art"><img class="h-sky" alt="" src="soundbook/sky.webp" style="--x:0.0000%;--y:0.0000%;--w:100.0000%;--mx:0%;--my:0%;--mw:0%">
 <img class="h-clouds" alt="" src="soundbook/clouds.webp" style="--x:0.0000%;--y:37.3626%;--w:100.0000%;--mx:-43%;--my:62%;--mw:192%">
 <img class="h-dog" alt="" src="soundbook/dog.webp" style="--x:74.4584%;--y:25.2747%;--w:16.1060%;--mx:55%;--my:55%;--mw:33%">
 <img class="h-cat" alt="" src="soundbook/cat.webp" style="--x:47.4914%;--y:50.2262%;--w:17.8734%;--mx:13%;--my:63%;--mw:38%">
@@ -523,7 +583,7 @@ header{aspect-ratio:3508/1547;background:#ffedcf}
  }).catch(()=>{});
 })();
 </script></header>
-<section id="dates"><div id="offer" class="stage" data-song="0"><img class="base" src="soundbook/clouds.webp"><img src="soundbook/notes.webp" style="width:19%;left:0%;top:2%;z-index:-1"><img src="soundbook/fire2.webp" style="width:12%;right:4%;top:3%"><div class="copy" aria-live="polite"><b>1/5–1/19　活動預告</b><h3>買大包，送小包</h3><p>指定飼料買大包，送 400g 隨身包。</p><a class="shopgo" href="https://www.bluebaypetfood.com/categories/dog-dryfood-s30">選購 S30 低敏犬糧 →</a></div><div class="band"><img src="soundbook/fooddog.webp"><img src="soundbook/fooddog.webp"><span class="small400" role="img" aria-label="雞肉燕麥 400g 隨身包"></span><img src="soundbook/catcloud.webp"></div></div><div class="waves"><h2>新春四波好康<span class="hornline" aria-hidden="true"></span></h2><nav><button disabled><span>1/5–1/19</span>年前囤糧<em>指定飼料買大送小</em><small>尚未解鎖</small></button><button disabled><span>1/20–2/2</span>團圓加菜<em>新品零食・羊年澎派包</em><small>尚未解鎖</small></button><button disabled><span>2/4–2/10</span>新春好禮<em>簽到＋LINE 轉盤</em><small>尚未解鎖</small></button><button disabled><span>2/11–2/15</span>開工回饋<em>點數回饋 8% 起</em><small>尚未解鎖</small></button></nav></div>
+<section id="dates"><div class="spring-frame" aria-hidden="true"></div><div id="offer" class="stage" data-song="0"><img class="base" src="soundbook/clouds.webp"><img src="soundbook/notes.webp" style="width:19%;left:0%;top:2%;z-index:-1"><img src="soundbook/fire2.webp" style="width:12%;right:4%;top:3%"><div class="copy" aria-live="polite"><b>1/5–1/19　活動預告</b><h3>買大包，送小包</h3><p>指定飼料買大包，送 400g 隨身包。</p><a class="shopgo" href="https://www.bluebaypetfood.com/categories/dog-dryfood-s30">選購 S30 低敏犬糧 →</a></div><div class="band"><img src="soundbook/fooddog.webp"><img src="soundbook/fooddog.webp"><span class="small400" role="img" aria-label="雞肉燕麥 400g 隨身包"></span><img src="soundbook/catcloud.webp"></div></div><div class="waves"><h2>新春四波好康<span class="hornline" aria-hidden="true"></span></h2><nav><button disabled><span>1/5–1/19</span>年前囤糧<em>指定飼料買大送小</em><small>尚未解鎖</small></button><button disabled><span>1/20–2/2</span>團圓加菜<em>新品零食・羊年澎派包</em><small>尚未解鎖</small></button><button disabled><span>2/4–2/10</span>新春好禮<em>簽到＋LINE 轉盤</em><small>尚未解鎖</small></button><button disabled><span>2/11–2/15</span>開工回饋<em>點數回饋 8% 起</em><small>尚未解鎖</small></button></nav></div>
 </section>
 <div class="holiday"><div class="walk"><section class="gifts" id="gift"><svg class="garland" viewBox="0 0 1000 150" preserveAspectRatio="none" aria-hidden="true"><defs><g id="lantern"><path d="M0-80V85" stroke="#ae231c" stroke-width="3"/><path d="M-5 52H5L8 87H-8Z" fill="#f7ad28"/><ellipse rx="42" ry="36" fill="#ee4731"/><g stroke="#ffb049" fill="none" stroke-width="2"><ellipse rx="28" ry="36"/><ellipse rx="11" ry="36"/></g><path d="M-15-37H15M-15 37H15" stroke="#b82821" stroke-width="8"/><circle cy="48" r="6" fill="#ffe39c"/></g></defs>
 <path d="M-30-10Q500 127 1030-10" fill="none" stroke="#cb653c" stroke-width="2"/><use href="#lantern" transform="translate(72 60) scale(1)"/><use href="#lantern" transform="translate(192 64) scale(0.76)"/><use href="#lantern" transform="translate(305 73) scale(0.54)"/><use href="#lantern" transform="translate(400 77) scale(0.43)"/><use href="#lantern" transform="translate(500 84) scale(0.57)"/><use href="#lantern" transform="translate(600 77) scale(0.43)"/><use href="#lantern" transform="translate(695 73) scale(0.54)"/><use href="#lantern" transform="translate(808 64) scale(0.76)"/><use href="#lantern" transform="translate(928 60) scale(1)"/></svg><div class="box-space" aria-hidden="true"></div><div class="boxmenu"><small>✦　新春限定　✦</small><h3>幸福狗聯名公益禮盒</h3>
