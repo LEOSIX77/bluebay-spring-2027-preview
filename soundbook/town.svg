@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" preserveAspectRatio="none">
+<defs>
+<g id="roof"><path d="M-76 0Q-34 3-4-41L0-56L4-41Q34 3 76 0L51 14H-51Z" fill="#87212a"/><path d="M-76 0Q-34 3-4-41L0-56L4-41Q34 3 76 0" fill="none" stroke="#ffbb61" stroke-width="4"/></g>
+<g id="tower"><path fill="#aa2928" d="M-51 5H51V175H-51Z"/><path stroke="#ff9860" stroke-width="9" stroke-dasharray="10 8" d="M-40 28H40M-40 78H40M-40 130H40"/><use href="#roof"/><use href="#roof" transform="translate(0 57) scale(1.18 .72)"/><use href="#roof" transform="translate(0 108) scale(1.35 .72)"/></g>
+<g id="star"><path d="M0-16Q1 0 12 0Q1 1 0 16Q-1 0-12 0Q-1 0 0-16" fill="#ffe48c"/></g>
+</defs>
+<circle cx="523" cy="239" r="163" fill="#ffca76"/>
+<path d="M0 181Q100 85 303 200T641 180T1000 180V380H0" fill="#f68047"/>
+<path d="M0 191Q120 161 315 212T621 221Q835 120 1000 203V380H0" fill="#d74329"/>
+<use href="#tower" transform="translate(125 145) scale(.93)"/><use href="#tower" transform="translate(822 185) scale(.76)"/><use href="#tower" transform="translate(928 112) scale(1.1)"/>
+<path d="M-5 274Q128 181 310 273T645 272T1005 258V380H-5" fill="#b52427"/>
+<path d="M-5 332Q135 251 366 316T703 319Q817 280 1005 321V385H-5" fill="#851725" stroke="#ffc472" stroke-width="3"/>
+<use href="#star" x="250" y="118"/><use href="#star" x="730" y="97"/><use href="#star" x="313" y="239"/><use href="#star" x="649" y="187"/>
+</svg>
