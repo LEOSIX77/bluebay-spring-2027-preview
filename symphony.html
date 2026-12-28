@@ -388,7 +388,7 @@ footer{background:#85151a}
 .packs{left:1%;width:64%}.cans{right:2%;width:33%}
 }
 
-#bonus .display{aspect-ratio:2;background:url(soundbook/podium.png) center bottom/contain no-repeat}
+#bonus .display{aspect-ratio:2;background:none}
 #bonus .display:after{bottom:15%;width:67%;left:16%;background:radial-gradient(ellipse,#76300091,transparent 68%)}
 #bonus .display:before{top:25%;left:4%}
 .envelopes div{width:115%;left:-7.5%;top:-5%;height:85%;background-size:41.14% 128%;clip-path:none;background-image:none}
@@ -415,27 +415,33 @@ footer{background:#85151a}
 #dates .shopgo:hover{background:#a52b1a}
 #dates .stage[data-song="0"] .shopgo{margin-top:.65em}
 #dates .stage{padding-top:7%;padding-bottom:8%}
-#bonus .tiers .display{background:none;isolation:isolate}
-#bonus .display:before{content:"";position:absolute;left:0;top:0;width:100%;height:100%;background:url(soundbook/scenes.png) 0 21%/200% 400% no-repeat;z-index:-1;text-shadow:none}
-#bonus .display:after{display:none}
-#bonus .display.feast:before{background-position:100% 20%;top:10%}
-#bonus .display.toys:before{background-position:0 77%;top:10%}
-#bonus .display.voucher:before{background-position:100% 83%;top:0}
-#bonus .display.voucher{transform:rotate(-6deg) scale(.87)}
-#bonus .voucher strong{inset:0 10% 0 0;display:flex;align-items:center;justify-content:center;color:#9d1c15;filter:none;gap:.3em;font-size:2cqw}
-#bonus .voucher em{font:bold 4.65cqw Georgia}
-#bonus .envelopes div{left:30%;top:-4%}
-#bonus .packs{left:15%;bottom:17%}
-#bonus .cans{right:18%;bottom:18%}
-#bonus .pad{right:16%;bottom:13%}
-#bonus .toys img{left:15%;bottom:23%}
-#bonus .toys img:last-child{left:32%;bottom:5%}
+
+#bonus .tiers .display{background:none;transform:none;isolation:isolate}
+#bonus .display:before,#bonus .display:after{display:none}
+#bonus .display>*{filter:drop-shadow(0 .45cqw .35cqw #55000960)}
+#bonus .envelopes div{height:125%;top:-13%;left:19%;filter:drop-shadow(0 .6cqw .35cqw #53000a88)}
+#bonus .packs{width:60%;height:100%;left:1%;bottom:1%}
+#bonus .packs img{filter:drop-shadow(-.25cqw .22cqw .19cqw #471b1666)}
+#bonus .packs img:first-child{left:2%;bottom:15%}
+#bonus .packs img:nth-child(2){left:33%;bottom:19%;transform:rotate(1deg)}
+#bonus .packs img:nth-child(3){left:17%;transform:rotate(-4deg)}
+#bonus .packs img:last-child{left:51%;transform:rotate(8deg)}
+#bonus .cans{width:32%;right:6%;height:98%;bottom:3%}
+#bonus .pad{right:9%;bottom:1%;height:100%;transform:rotate(9deg);box-shadow:0 0 0 1.5px #ffce84}
+#bonus .toys img{width:46%;height:76%;left:4%;bottom:26%;transform:rotate(-10deg)}
+#bonus .toys img:last-child{left:21%;bottom:-9%;width:44%;transform:rotate(6deg)}
+#bonus .display.voucher{width:83%;justify-self:center;aspect-ratio:2.46;background:#ffe59e;color:#9b1717;border:2px solid #ffe9ae;outline:1.5px solid #b76c2d;outline-offset:-.55cqw;transform:rotate(-4deg);border-radius:.8cqw;mask:radial-gradient(circle at 0 50%,transparent 5%,black 5.4%) left/51% 100% no-repeat,radial-gradient(circle at 100% 50%,transparent 5%,black 5.4%) right/51% 100% no-repeat}
+#bonus .voucher strong{display:flex;align-items:center;justify-content:center;gap:.4em;inset:0 12% 0 0;font-size:1.85cqw;filter:none}
+#bonus .voucher em{font:900 4.6cqw Georgia}
+#bonus .voucher strong:after{content:"";position:absolute;right:0;height:100%;border-right:2px dashed #a3292380}
 @media(max-width:760px){
 #dates .stage{padding-top:13%;padding-bottom:16%}
 #dates .shopgo{margin-bottom:2cqw}
-#bonus .display.voucher{transform:rotate(-6deg)}
-#bonus .voucher strong{font-size:3.5cqw}
-#bonus .voucher em{font-size:7cqw}
+#bonus .tiers article{padding-block:6cqw}
+#bonus .tiers .display{transform:scale(1.08)}
+#bonus .display.voucher{width:96%;transform:rotate(-4deg);outline-offset:-1.05cqw}
+#bonus .voucher strong{font-size:3.35cqw}
+#bonus .voucher em{font-size:7.8cqw}
 }
 </style><main><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="cloud-fill" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.5" result="soft"/><feComponentTransfer in="soft" result="mask"><feFuncA type="linear" slope="5" intercept="-0.32"/></feComponentTransfer><feFlood flood-color="#ffe4c5" result="cream"/><feComposite in="cream" in2="mask" operator="in" result="solid"/><feMerge><feMergeNode in="solid"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs></svg><header><picture><source media="(max-width:760px)" srcset="soundbook/phone.jpg"><img src="soundbook/desktop.jpg" alt="倍力 2027 新春交響樂，四波好康過好年"></picture><a class="jump" href="#dates" aria-label="前往逛逛"></a></header>
 <section id="dates"><div class="stage" data-song="0"><img class="base" src="soundbook/clouds.webp"><img src="soundbook/notes.webp" style="width:19%;left:0%;top:2%;z-index:-1"><img src="soundbook/fire2.webp" style="width:12%;right:4%;top:3%"><div class="copy"><b>1/5–1/19　活動預告</b><h3>買大包，送小包</h3><p>指定飼料買大包，送 400g 隨身包。</p><a class="shopgo" href="https://www.bluebaypetfood.com/categories/dog-dryfood-s30">選購 S30 低敏犬糧 →</a></div><div class="band"><img src="soundbook/fooddog.webp"><img src="soundbook/fooddog.webp"><span class="small400" role="img" aria-label="雞肉燕麥 400g 隨身包"></span><img src="soundbook/catcloud.webp"></div></div><div class="waves"><h2>新春四波好康<span class="hornline" aria-hidden="true"></span></h2><nav><button disabled><span>1/5–1/19</span>年前囤糧<em>指定飼料買大送小</em><small>尚未解鎖</small></button><button disabled><span>1/20–2/2</span>團圓加菜<em>新品零食・羊年澎派包</em><small>尚未解鎖</small></button><button disabled><span>2/4–2/10</span>新春好禮<em>簽到＋LINE 轉盤</em><small>尚未解鎖</small></button><button disabled><span>2/11–2/15</span>開工回饋<em>點數回饋 8% 起</em><small>尚未解鎖</small></button></nav></div>
