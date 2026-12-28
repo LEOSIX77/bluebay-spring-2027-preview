@@ -259,26 +259,86 @@ footer{background:#85151a}
 #dates .waves h2,#items #shelf,#new h2:first-child{width:66cqw;height:14cqw;font-size:6.1cqw}
 #new h2:first-child{width:96cqw;font-size:5.7cqw;letter-spacing:.025em;margin-bottom:4cqw}
 }
+
+.linego,.mealgo{display:none}
+[data-song="2"] .linego,[data-song="1"] .mealgo{display:inline-block;background:#a62421;color:white;border-radius:3em;padding:.55em 1em;margin-top:1em;font-size:clamp(13px,1.5cqw,20px)}
+.stage:not([data-song="0"]) .band img:not(:last-child){display:none}
+.stage:not([data-song="0"]) .band:before,.rewards i{content:"";display:block;height:100%;aspect-ratio:1;margin:auto;background:url(soundbook/acts.png) left center/300% auto no-repeat}
+.stage[data-song="2"] .band:before{background-position:center}
+.stage[data-song="3"] .band:before,.rewards i{background-position:right center}
+.stage[data-song="1"] h3{font-size:3.7cqw}
+#gift.gifts{padding-inline:6%}.giftpic{width:45%}.boxmenu{width:50%}
+#gift .boxmenu h3{font-size:3.25cqw}
+.choice{display:flex;justify-content:center;gap:.6em}
+.choice button{font-size:clamp(15px,1.65cqw,24px);color:#fff3ca;background:#8a1419;padding:.4em 1.45em;border-radius:2em;border:1px solid #ffda83;box-shadow:none}
+.choice [aria-pressed=true]{color:#86100c;background:#ffe2a1}
+#inside,dialog ul{list-style:none;padding:0;font-size:clamp(14px,1.52cqw,22px);line-height:1.8;margin:.7em auto}
+.total b{font: bold 1.9em Georgia;color:#ffe19d}
+#products a{color:#822318;text-align:center}
+#products a strong{font-size:.86em;margin:.3em auto .6em;color:#bc3821}
+#products a b{margin-top:auto;width:100%;padding:.55em 0;font-size:1em}
+#products del{font-size:.72em;font-weight:400}
+#bonus{background:linear-gradient(#a8151c,#8c0c19,#a8151c);color:#fff0ca;padding:3% 6% 5%}
+#bonus h2{background:url(soundbook/plaque.png) center/100% 165% no-repeat;width:38cqw;margin:auto;line-height:8cqw}
+#bonus p{margin:.5em 0 1.6em}
+.rewards{display:grid;grid-template-columns:repeat(4,1fr);gap:1.3cqw}
+.rewards article{font-size:1.42cqw;padding:7% 2%;border:2px solid #ffcc76;border-radius:1em;background:#fff4dd;color:#862413}
+.rewards b{font: bold 1.55em Georgia;color:#c42116}
+.rewards article div{display:flex;width:91%;height:12cqw;margin:6% auto;justify-content:center;align-items:center;gap:2%}
+.rewards img{width:49%;height:100%;object-fit:cover;border-radius:.6em}
+.rewards article:first-child img{width:74%}
+.rewards article:nth-child(2) img{object-fit:contain;background:white}
+.rewards article:nth-child(3) img:first-child{object-position:26% 89%;object-fit:cover}
+.rewards small{display:block;margin-top:.4em}
+@media(max-width:760px){
+.stage[data-song="1"] h3{font-size:7.75cqw}
+#gift .boxmenu h3{font-size:7cqw}.boxmenu{width:100%}.giftpic{width:65%}
+#products a{padding-inline:3%;font-size:3.75cqw}
+#products a span{font-size:3.15cqw}
+#bonus{padding:9% 4%}#bonus h2{width:66cqw;line-height:14cqw}
+.rewards{grid-template-columns:1fr 1fr;gap:3cqw}
+.rewards article{font-size:3.25cqw}.rewards article div{height:30cqw}
+}
+
+.rewards .toy{width:49%;height:100%;border-radius:.6em;background:#8abeca url(soundbook/ball.png) 8% 70%/167% auto no-repeat}
+.rewards article:nth-child(3) img{object-position:center}
+#products a b del{margin-left:.18em}
+#products a span{color:#524545}
+#bonus p{font-size:clamp(14px,1.55cqw,24px)}
+@media(max-width:760px){.rewards small{font-size:3.1cqw}.rewards .toy{background-size:170% auto}}
 </style><main><header><picture><source media="(max-width:760px)" srcset="soundbook/phone.jpg"><img src="soundbook/desktop.jpg" alt="倍力 2027 新春交響樂，四波好康過好年"></picture><a class="jump" href="#dates" aria-label="前往逛逛"></a></header>
-<section id="dates"><div class="stage" data-song="0"><img class="base" src="soundbook/clouds.webp"><img src="soundbook/notes.webp" style="width:25%;left:1%;top:2%;z-index:-1"><img src="soundbook/fire2.webp" style="width:12%;right:4%;top:3%"><div class="copy"><b>1/5–1/19　活動預告</b><h3>買大包，送小包</h3><p>指定飼料買大包，送 400g 隨身包。</p></div><div class="band"><img src="soundbook/fooddog.webp"><img src="soundbook/fooddog.webp"><span class="small400" role="img" aria-label="雞肉燕麥 400g 隨身包"></span><img src="soundbook/catcloud.webp"></div></div><div class="waves"><h2>新春四波好康</h2><nav><button disabled><span>1/5–1/19</span>年前囤糧<em>指定飼料買大送小</em><small>尚未解鎖</small></button><button disabled><span>1/20–2/2</span>團圓加菜<em>年菜・零食自由配</em><small>尚未解鎖</small></button><button disabled><span>2/4–2/10</span>新春好禮<em>簽到＋LINE 轉盤</em><small>尚未解鎖</small></button><button disabled><span>2/11–2/15</span>開工回饋<em>新春獎勵兌換</em><small>尚未解鎖</small></button></nav></div>
+<section id="dates"><div class="stage" data-song="0"><img class="base" src="soundbook/clouds.webp"><img src="soundbook/notes.webp" style="width:25%;left:1%;top:2%;z-index:-1"><img src="soundbook/fire2.webp" style="width:12%;right:4%;top:3%"><div class="copy"><b>1/5–1/19　活動預告</b><h3>買大包，送小包</h3><p>指定飼料買大包，送 400g 隨身包。</p><a class="linego" href="https://line.me/R/ti/p/%40ogz1242y">加入 LINE 好友，等簽到通知 →</a><a class="mealgo" href="#items">汪汪年菜組 $1,888 →</a></div><div class="band"><img src="soundbook/fooddog.webp"><img src="soundbook/fooddog.webp"><span class="small400" role="img" aria-label="雞肉燕麥 400g 隨身包"></span><img src="soundbook/catcloud.webp"></div></div><div class="waves"><h2>新春四波好康</h2><nav><button disabled><span>1/5–1/19</span>年前囤糧<em>指定飼料買大送小</em><small>尚未解鎖</small></button><button disabled><span>1/20–2/2</span>團圓加菜<em>新品零食・羊年澎派包</em><small>尚未解鎖</small></button><button disabled><span>2/4–2/10</span>新春好禮<em>簽到＋LINE 轉盤</em><small>尚未解鎖</small></button><button disabled><span>2/11–2/15</span>開工回饋<em>點數回饋 8% 起</em><small>尚未解鎖</small></button></nav></div>
 </section>
 <div class="holiday"><div class="walk"><section class="gifts" id="gift"><svg class="garland" viewBox="0 0 1000 150" preserveAspectRatio="none" aria-hidden="true"><defs><g id="lantern"><path d="M0-80V85" stroke="#ae231c" stroke-width="3"/><path d="M-5 52H5L8 87H-8Z" fill="#f7ad28"/><ellipse rx="42" ry="36" fill="#ee4731"/><g stroke="#ffb049" fill="none" stroke-width="2"><ellipse rx="28" ry="36"/><ellipse rx="11" ry="36"/></g><path d="M-15-37H15M-15 37H15" stroke="#b82821" stroke-width="8"/><circle cy="48" r="6" fill="#ffe39c"/></g></defs>
-<path d="M-30-10Q500 127 1030-10" fill="none" stroke="#cb653c" stroke-width="2"/><use href="#lantern" transform="translate(72 60) scale(1)"/><use href="#lantern" transform="translate(192 64) scale(0.76)"/><use href="#lantern" transform="translate(305 73) scale(0.54)"/><use href="#lantern" transform="translate(400 77) scale(0.43)"/><use href="#lantern" transform="translate(500 84) scale(0.57)"/><use href="#lantern" transform="translate(600 77) scale(0.43)"/><use href="#lantern" transform="translate(695 73) scale(0.54)"/><use href="#lantern" transform="translate(808 64) scale(0.76)"/><use href="#lantern" transform="translate(928 60) scale(1)"/></svg><img class="giftpic" src="soundbook/gift.png" alt="幸福狗盒插畫示意"><div><small>✦　新春限定・幸福狗盒　✦</small><h3>給牠的第一份年禮</h3><p>拜年帶上幸福狗盒，<br>也替家裡搖尾巴的那位準備一份。</p><button class="pill" onclick="document.querySelector('dialog').showModal()">選購幸福狗盒 →</button></div></section>
-<div class="bazaar"><section class="shop" id="items"><h2 id="shelf">毛孩年貨精選</h2><div id="products"><a href="https://www.bluebaypetfood.com/products/dog-dryfood-s30-lamb-1500"><img src="https://shoplineimg.com/5d75ea2814d2b000015a9c68/632ee30dbde69287883f805c/750x.jpg?" alt="S30 低敏犬糧">S30 低敏犬糧<span>羊肉南瓜・1.5 kg</span><b>看商品 →</b></a><a href="https://www.bluebaypetfood.com/products/sense-digestive-400"><img src="https://shoplineimg.com/5d75ea2814d2b000015a9c68/686e4c4c1641e900103d0f2b/750x.jpg?" alt="Sense 低敏貓糧">Sense 低敏貓糧<span>田野雞・400 g</span><b>看商品 →</b></a><a href="https://www.bluebaypetfood.com/products/dog-animate-sensitive-skin-care-1500-1"><img src="https://shoplineimg.com/5d75ea2814d2b000015a9c68/6683d48e494323000defa576/750x.jpg?" alt="Animate 無穀犬糧">Animate 無穀犬糧<span>海魚鹿肉・5 kg</span><b>看商品 →</b></a><a href="https://www.bluebaypetfood.com/products/animate-cat-all-1500"><img src="https://shoplineimg.com/5d75ea2814d2b000015a9c68/69c0af2832f2317c9b5c9fd1/750x.png?" alt="Animate 無穀貓糧">Animate 無穀貓糧<span>凍乾鮮糧・1.5 kg</span><b>看商品 →</b></a></div></section>
+<path d="M-30-10Q500 127 1030-10" fill="none" stroke="#cb653c" stroke-width="2"/><use href="#lantern" transform="translate(72 60) scale(1)"/><use href="#lantern" transform="translate(192 64) scale(0.76)"/><use href="#lantern" transform="translate(305 73) scale(0.54)"/><use href="#lantern" transform="translate(400 77) scale(0.43)"/><use href="#lantern" transform="translate(500 84) scale(0.57)"/><use href="#lantern" transform="translate(600 77) scale(0.43)"/><use href="#lantern" transform="translate(695 73) scale(0.54)"/><use href="#lantern" transform="translate(808 64) scale(0.76)"/><use href="#lantern" transform="translate(928 60) scale(1)"/></svg><img class="giftpic" src="soundbook/gift.png" alt="幸福狗盒插畫示意"><div class="boxmenu"><small>✦　新春限定　✦</small><h3>幸福狗聯名公益禮盒</h3>
+<div class="choice"><button aria-pressed="true" onclick="box(0)">汪汪版</button><button aria-pressed="false" onclick="box(1)">喵喵版</button></div>
+<div aria-live="polite"><ul id="inside"><li>聯名禮盒 × 1</li><li>關東煮｜芝麻豬血糕、燕麥魚板各 1</li><li>海苔雞鮭波卡 × 1</li><li>鹿肉凍乾 × 1</li></ul></div>
+<div class="total">整盒 <b>$899</b></div><button class="pill" onclick="showBox()">查看汪汪版明細 →</button></div></section>
+<div class="bazaar"><section class="shop" id="items"><h2 id="shelf">毛孩年貨精選</h2><div id="products"><a href="https://www.bluebaypetfood.com/products/dog-dryfood-s30-lamb-7500"><img src="https://img.shoplineapp.com/media/image_clips/6a05822719d4744a439da2f2/original.jpg" alt="S30 低敏犬糧">S30 低敏犬糧<span>7.5kg 以上</span><strong>買大送小</strong><b>$1,330 <del>$1,580</del></b></a><a href="https://www.bluebaypetfood.com/products/sense-digestive-6000"><img src="https://img.shoplineapp.com/media/image_clips/691d8c9a6a0a42bc614805a9/original.jpg" alt="Sense 低敏貓糧">Sense 低敏貓糧<span>6kg 以上</span><strong>買大送小</strong><b>$1,229 <del>$1,480</del></b></a><a href="#items" onclick="meal();return false"><img src="https://img.shoplineapp.com/media/image_clips/636211ad1b8c2e002bbaf7bc/original.jpg" alt="汪汪專屬年菜組">汪汪專屬年菜組<span>狗餐包 12 入＋凍乾 2 入</span><strong>再送犬糧 400g</strong><b>$1,888 <del>$2,380</del></b></a><a href="https://www.bluebaypetfood.com/categories/triple-purift-cat-litter"><img src="https://img.shoplineapp.com/media/image_clips/6af6d125c164ceac141cb062/original.png" alt="貓砂團貨區">貓砂團貨區<span>豆腐砂、礦砂</span><strong>箱入送招財貓抓板</strong><b>單包最低 $188 起 </b></a></div></section>
 
-</div><section class="joint" id="joint"><div class="jfcopy"><div class="brand">優彈力 <span>關節專護保健粉</span></div><strong>✦　台灣品牌首例　✦</strong><h3>關節複方實驗研究<br>登上 <b>SCI</b> 獸醫期刊</h3><i>Veterinary Medicine and Science</i></div><div class="formula"><div class="pack60" role="img" aria-label="優彈力 60 顆入"></div><div>日本專利 N-乙醯<br>-D-葡萄糖胺<b>140 mg</b></div><div>日本專利<br>II 型膠原蛋白<b>50 mg</b></div><div>維生素 C、鳳梨酵素<br>日本專利薑黃</div><div>鯊魚軟骨粉<b>130 mg</b></div></div><a class="pill" href="https://leosix77.github.io/bluebay-jointfix-preview/?v=51ebbc4#offer">歡慶優惠專區　›››</a></section>
-<section class="new" id="new"><h2>新客見面禮，收紅包囉！</h2><div class="duet"><img alt="打鼓的倍力狗狗" src="soundbook/dog.webp"><img alt="彈吉他的倍力貓咪" src="soundbook/cat.webp"></div><div class="tickets"><a href="https://www.bluebaypetfood.com/pages/new-friend"><strong>NT$<em>1</em> 試吃包</strong><span>挑選口味 ›</span></a><a href="https://www.bluebaypetfood.com/categories/freeshipping-new"><strong>滿 $<em>499</em> 免運</strong><span>逛新客專區 ›</span></a></div><h2 class="wish">祝你和毛孩，好運一整年！</h2></section></div></div><footer><h2>春節訂購須知</h2><details><summary>春節期間何時出貨？</summary><p>年前截止收單、暫停出貨與年後恢復配送時間以官網最新公告為準。</p></details><details><summary>新春轉盤與獎勵怎麼使用？</summary><p>轉盤於倍力 LINE 官方帳號進行。請依獲獎通知確認領取方式、適用品項及使用期限。</p></details><details><summary>新客優惠與退換貨</summary><p>試吃包限購數量、首購資格及配送方式請見新客專區。退換貨請洽客服。</p></details><a href="https://line.me/R/ti/p/%40ogz1242y">聯絡 LINE 客服 ↗</a><a href="#dates">回到活動 ↑</a><p>2027 倍力新春活動提案預覽｜禮盒插畫、商品組合與優惠為示意，實際售價及活動辦法以正式公告為準。</p></footer><dialog><h3>幸福狗盒</h3><p>禮盒內容與開賣時間將另行公告。</p><form method="dialog"><button class="pill">繼續逛逛</button></form></dialog></main>
+</div><section id="bonus"><h2>滿額好禮贈</h2><p>數量有限，贈完為止</p><div class="rewards">
+<article>滿 <b>$899</b><div><img src="soundbook/packet.webp" alt="品牌紅包袋"></div>送品牌紅包袋<small>款式隨機</small></article>
+<article>滿 <b>$1,500</b><div><img src="https://img.shoplineapp.com/media/image_clips/6a8ea74bff1fcfc695f7bc02/original.jpg" alt="狗餐包"><img src="https://img.shoplineapp.com/media/image_clips/65d854ddce847d671399976c/original.jpg" alt="海島罐"></div>狗餐包／海島罐<small>兩款皆為 4 入・口味隨機</small></article>
+<article>滿 <b>$2,500</b><div><span class="toy" role="img" aria-label="大啾啾球"></span><img src="soundbook/scratch.webp" alt="招財貓抓板"></div>大啾啾球／招財貓抓板</article>
+<article>滿 <b>$6,000</b><div><i></i></div>現折 <b>$600</b></article></div></section><section class="joint" id="joint"><div class="jfcopy"><div class="brand">優彈力 <span>關節專護保健粉</span></div><strong>✦　台灣品牌首例　✦</strong><h3>關節複方實驗研究<br>登上 <b>SCI</b> 獸醫期刊</h3><i>Veterinary Medicine and Science</i></div><div class="formula"><div class="pack60" role="img" aria-label="優彈力 60 顆入"></div><div>日本專利 N-乙醯<br>-D-葡萄糖胺<b>140 mg</b></div><div>日本專利<br>II 型膠原蛋白<b>50 mg</b></div><div>維生素 C、鳳梨酵素<br>日本專利薑黃</div><div>鯊魚軟骨粉<b>130 mg</b></div></div><a class="pill" href="https://leosix77.github.io/bluebay-jointfix-preview/?v=51ebbc4#offer">歡慶優惠專區　›››</a></section>
+<section class="new" id="new"><h2>新客見面禮，收紅包囉！</h2><div class="duet"><img alt="打鼓的倍力狗狗" src="soundbook/dog.webp"><img alt="彈吉他的倍力貓咪" src="soundbook/cat.webp"></div><div class="tickets"><a href="https://www.bluebaypetfood.com/pages/new-friend"><strong>NT$<em>1</em> 試吃包</strong><span>挑選口味 ›</span></a><a href="https://www.bluebaypetfood.com/categories/freeshipping-new"><strong>滿 $<em>499</em> 免運</strong><span>逛新客專區 ›</span></a></div><h2 class="wish">祝你和毛孩，好運一整年！</h2></section></div></div><footer><h2>春節訂購須知</h2><details><summary>春節期間何時出貨？</summary><p>年前截止收單、暫停出貨與年後恢復配送時間以官網最新公告為準。</p></details><details><summary>新春轉盤與獎勵怎麼使用？</summary><p>轉盤於倍力 LINE 官方帳號進行。請依獲獎通知確認領取方式、適用品項及使用期限。</p></details><details><summary>新客優惠與退換貨</summary><p>試吃包限購數量、首購資格及配送方式請見新客專區。退換貨請洽客服。</p></details><a href="https://line.me/R/ti/p/%40ogz1242y">聯絡 LINE 客服 ↗</a><a href="#dates">回到活動 ↑</a><p>2027 倍力新春活動提案預覽｜禮盒插畫、商品組合與優惠為示意，實際售價及活動辦法以正式公告為準。</p></footer><dialog><h3></h3><div id="summary"></div><form method="dialog"><button class="pill">繼續逛逛</button></form></dialog></main>
 <script>
-const phases=[['1/5–1/19','年前囤糧','買大包，送小包','指定飼料買大包，送 400g 隨身包。'],['1/20–2/2','團圓加菜','年菜零食自由配','替毛孩加菜，再挑一份幸福狗盒。'],['2/4–2/10','新春好禮','簽到＋LINE 轉盤','到倍力 LINE 玩轉盤，年後再用好禮。'],['2/11–2/15','開工回饋','新春好禮年後用','依獎勵通知確認期限及適用商品。']]
+const choices=document.querySelectorAll('.choice button'),dogList=document.querySelector('#inside').innerHTML
+function box(i){choices.forEach((el,k)=>el.setAttribute('aria-pressed',i===k));q('#inside').innerHTML=i?'<li>聯名禮盒 × 1</li><li>鮭魚菲力 × 1</li><li>鮮貝雞丁 × 1</li><li>海島罐 × 2（短效期）</li>':dogList;q('.boxmenu .pill').textContent='查看'+choices[i].textContent+'明細 →'}
+function info(title,content){q('dialog h3').textContent=title;q('#summary').innerHTML=content;q('dialog').showModal()}
+function showBox(){info('幸福狗聯名公益禮盒・'+q('.choice [aria-pressed=true]').textContent,'<ul>'+q('#inside').innerHTML+'</ul>整盒 $899')}
+function meal(){info('汪汪專屬年菜組','狗餐包 12 入＋凍乾 2 入<br>加贈犬糧 400g<br>年菜組 $1,888')}
+
+const phases=[['1/5–1/19','年前囤糧','買大包，送小包','指定飼料買大包，送 400g 隨身包。'],['1/20–2/2','團圓加菜','年貨大街即將開張','新品零食驚喜上市！<br>人寵共食公益聯名禮盒<br>羊年澎派包／凍乾驚喜組 $588 起<br>數量有限，售完為止。'],['2/4–2/10','新春好禮','新春轉好禮','購物金、電影票、滿千折百優惠券<br>天天簽到天天領，新年紅包無上限！'],['2/11–2/15','開工回饋','開工點數加倍送','轉盤好禮使用黃金期！<br>下單再享點數回饋 8% 起']]
 const tabs=document.querySelector('nav'),q=s=>document.querySelector(s);let day,last
 function pick(i){
- q('.stage').dataset.song=i;const p=phases[i];q('.copy b').textContent=p[0]+'　'+tabs.children[i].querySelector('small').textContent;q('h3').textContent=p[2];q('.copy p').textContent=p[3]
+ q('.stage').dataset.song=i;const p=phases[i];q('.copy b').textContent=p[0]+'　'+tabs.children[i].querySelector('small').textContent;q('h3').textContent=p[2];q('.copy p').innerHTML=p[3];q('.band').setAttribute('aria-label',['買大送小','驚喜盒','LINE 轉盤示意','開工點數'][i])
  Array.from(tabs.children).forEach((b,k)=>b.classList.toggle('active',i==k))
  const art=[['fooddog','fooddog'],['cat','notes'],['dog','fire3'],['foodcat','fooddog']][i]
  document.querySelectorAll('.band img').forEach((img,j)=>{if(j<2)img.src='soundbook/'+art[j]+'.webp'})
 }
 function sync(){day=+new Date(Date.now()+28800000).toISOString().slice(0,10).replaceAll('-','')-20270000;if(day===last)return;last=day;tabs.innerHTML=''
- phases.forEach((p,i)=>{let b=document.createElement('button');b.disabled=day<[105,120,204,211][i];b.innerHTML='<span>'+p[0]+'</span>'+p[1]+'<em>'+['指定飼料買大送小','年菜・零食自由配','簽到＋LINE 轉盤','新春獎勵兌換'][i]+'</em><small>'+(b.disabled?'尚未解鎖':day>[119,202,210,215][i]?'已結束':'進行中')+'</small>';b.onclick=()=>{pick(i);q(".stage").scrollIntoView({block:"center"})};tabs.append(b)})
+ phases.forEach((p,i)=>{let b=document.createElement('button');b.disabled=day<[105,120,204,211][i];b.innerHTML='<span>'+p[0]+'</span>'+p[1]+'<em>'+['指定飼料買大送小','新品零食・羊年澎派包','簽到＋LINE 轉盤','點數回饋 8% 起'][i]+'</em><small>'+(b.disabled?'尚未解鎖':day>[119,202,210,215][i]?'已結束':'進行中')+'</small>';b.onclick=()=>{pick(i);q(".stage").scrollIntoView({block:"center"})};tabs.append(b)})
  pick(day<120?0:day<203?1:day<211?2:3)}
 sync();setInterval(sync,1000);document.addEventListener('visibilitychange',sync)
 </script>
