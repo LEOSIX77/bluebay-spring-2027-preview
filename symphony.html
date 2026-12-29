@@ -12,17 +12,17 @@ header:after{content:"";position:absolute;bottom:-1px;left:0;width:100%;height:5
 .bb-art img{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:auto}
 .bb-art .h-sky{inset:0;width:100%;height:100%;object-fit:cover;object-position:42% top}
 @media(max-width:760px){.bb-art img{left:var(--mx);top:var(--my);width:var(--mw)}}
-.bb-art.ready :is(.h-title,.h-year){animation:bbLift 4.8s ease-in-out infinite}
-.bb-art.ready :is(.h-fire1,.h-fire2,.h-fire3,.h-fire4){animation:bbBloom 6.8s ease-in-out var(--delay) infinite}
-.h-fire1{--delay:-.8s}.h-fire2{--delay:-4.2s}.h-fire3{--delay:-2.5s}.h-fire4{--delay:-5.9s}
-.bb-art.ready .h-clouds{animation:bbMist 17s ease-in-out infinite;transform-origin:center bottom}
-.bb-art.ready :is(.h-catcloud,.h-dogcloud){animation:bbDrift 10s ease-in-out infinite}
+.bb-art.ready :is(.h-title,.h-year){animation:bbLift 4.3s ease-in-out infinite}
+.bb-art.ready :is(.h-fire1,.h-fire2,.h-fire3,.h-fire4){animation:bbBloom 6s ease-in-out var(--delay) infinite}
+.h-fire1{--delay:-.8s}.h-fire2{--delay:-4.2s}.h-fire3{--delay:-2.5s}.h-fire4{--delay:-5.3s}
+.bb-art.ready .h-clouds{animation:bbMist 13s ease-in-out infinite;transform-origin:center bottom}
+.bb-art.ready :is(.h-catcloud,.h-dogcloud){animation:bbDrift 8s ease-in-out infinite}
 .bb-art.ready .h-dogcloud{animation-delay:-5s}
 .bb-art.ready :is(.h-spark1,.h-spark2){animation:bbGlimmer 3s ease-in-out infinite alternate}
-@keyframes bbLift{50%{transform:translateY(-.62cqw)}}
-@keyframes bbBloom{0%,100%{opacity:.08;transform:scale(.65)}14%{opacity:1;transform:scale(1)}38%{opacity:.94;transform:scale(1.04)}73%{opacity:.35;transform:scale(1.09)}86%{opacity:0;transform:scale(1.1)}87%{opacity:0;transform:scale(.55)}}
-@keyframes bbMist{0%,100%{transform:scale(1.018) translateX(-.75%)}50%{transform:scale(1.018) translateX(.75%)}}
-@keyframes bbDrift{50%{transform:translate(.74cqw,-.28cqw)}}
+@keyframes bbLift{50%{transform:translateY(clamp(-12px,-1.15cqw,-4px))}}
+@keyframes bbBloom{0%,100%{opacity:.06;transform:scale(.49)}14%{opacity:1;transform:scale(1)}38%{opacity:1;transform:scale(1.09)}73%{opacity:.4;transform:scale(1.14)}86%{opacity:0;transform:scale(1.15)}87%{opacity:0;transform:scale(.55)}}
+@keyframes bbMist{0%,100%{transform:scale(1.026) translateX(-1.1%)}50%{transform:scale(1.026) translateX(1.1%)}}
+@keyframes bbDrift{50%{transform:translate(1.02cqw,-.42cqw)}}
 @keyframes bbGlimmer{to{opacity:.45;transform:scale(.83)}}
 .bb-art.paused img{animation-play-state:paused!important}
 @media(prefers-reduced-motion:reduce){.bb-art.ready img{animation:none!important}}
@@ -588,6 +588,16 @@ header{mask-image:linear-gradient(#000 84%,transparent 98%),radial-gradient(elli
 #gift #inside{margin-top:.35em}
 #bonus .feast .packs img:only-child{left:24%;bottom:5%;width:71%;height:90%;transform:rotate(-7deg)}
 @media(max-width:760px){#gift .duo{font-size:max(15px,4cqw)}#gift .tea{padding:.9em .8em}#bonus article:nth-child(2) .benefit{font-size:3.75cqw}}
+
+@media(prefers-reduced-motion:no-preference){
+.bb-art.ready .h-notes,#offer>img:nth-child(2){animation:noteSway 4.6s ease-in-out infinite}
+#offer>img:nth-child(3){animation:bbBloom 5.6s ease-in-out -1s infinite}
+#offer .band{animation:offerLift 4.9s ease-in-out infinite}
+#offer[data-song="0"] .band img:last-child{animation:cloudSlip 7s ease-in-out infinite}
+}
+@keyframes offerLift{50%{translate:0 clamp(-9px,-1cqw,-4px)}}
+@keyframes cloudSlip{50%{translate:clamp(4px,.7cqw,9px) clamp(2px,.45cqw,6px)}}
+@keyframes noteSway{50%{translate:.35cqw -.65cqw}}
 </style><main><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="cloud-fill" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.5" result="soft"/><feComponentTransfer in="soft" result="mask"><feFuncA type="linear" slope="5" intercept="-0.32"/></feComponentTransfer><feFlood flood-color="#ffe4c5" result="cream"/><feComposite in="cream" in2="mask" operator="in" result="solid"/><feMerge><feMergeNode in="solid"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs></svg><header role="img" aria-label="倍力 2027 新春交響樂，四波好康過好年"><div aria-hidden="true" class="bb-art"><img class="h-sky" alt="" src="soundbook/sky.webp" style="--x:0.0000%;--y:0.0000%;--w:100.0000%;--mx:0%;--my:0%;--mw:0%">
 <img class="h-clouds" alt="" src="soundbook/clouds.webp" style="--x:0.0000%;--y:37.3626%;--w:100.0000%;--mx:-43%;--my:62%;--mw:192%">
 <img class="h-dog" alt="" src="soundbook/dog.webp" style="--x:74.4584%;--y:25.2747%;--w:16.1060%;--mx:55%;--my:55%;--mw:33%">
