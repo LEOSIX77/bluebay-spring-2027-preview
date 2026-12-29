@@ -618,10 +618,16 @@ header{mask-image:linear-gradient(#000 84%,transparent 98%),radial-gradient(elli
 #gift .box-space .openbox{bottom:5%;left:50%;transform:translateX(-50%);color:#8e1d13;background:#ffdf91;box-shadow:0 3px #ce6927;padding:.55em 1.45em;white-space:nowrap;border-radius:2em;font-size:clamp(15px,4cqw,21px);min-height:42px}
 #gift[data-layer] .openbox{background:transparent;color:#ffebbe;box-shadow:none;text-decoration:underline;text-underline-offset:.25em}
 #gift .sample{position:absolute;bottom:-1%;left:0;width:100%;font-size:clamp(12px,3.15cqw,15px);color:#ffdbac}
-#gift .duo>.layer,#gift:not([data-layer=tea]) .duo,#gift:not([data-layer=pet]) .contents{display:none}
+#gift .duo>.layer{display:none}
+#gift .gift-details{display:grid;width:100%;align-items:center}
+#gift .gift-details>div{grid-area:1/1;transition:opacity .2s}
+#gift .intro strong{display:block;font-size:1.35em;margin-bottom:.6em}
+#gift .intro button{display:block;width:88%;margin:.55em auto;border-radius:.6em;border:1px solid #ffd381;background:#85171977;font:inherit;color:#fff2cc;padding:.7em 0;box-shadow:none;transform:none}
+#gift .intro button:hover{background:#962020}
+#gift:not([data-layer=tea]) .duo,#gift:not([data-layer=pet]) .contents,#gift[data-layer] .intro{visibility:hidden;opacity:0;pointer-events:none}
 #gift .contents{width:100%}
 #gift .intro{font-size:clamp(15px,1.44cqw,21px);color:#ffedc4;margin:1em 0 .3em}
-#gift[data-layer] .intro{display:none}
+
 #gift .contents .layer{color:#ffe1a3;margin-top:1em;font-size:clamp(16px,1.6cqw,22px)}
 @media(max-width:760px){
 #gift .boxmenu .choice{order:-2}
@@ -679,13 +685,13 @@ header{mask-image:linear-gradient(#000 84%,transparent 98%),radial-gradient(elli
 <g fill="#ffbd3c" stroke="#ffed9d" stroke-width="3"><path d="M200 51Q145-24 124 24T200 51Q254-24 276 24T200 51"/><circle cx="200" cy="53" r="30" fill="#a51a1a"/></g>
 <g fill="#ffdf81"><ellipse cx="200" cy="60" rx="13" ry="9"/><circle cx="186" cy="48" r="4"/><circle cx="195" cy="42" r="4"/><circle cx="205" cy="42" r="4"/><circle cx="214" cy="48" r="4"/></g></svg><label>打開禮盒　›</label></button><button type="button" class="openbox">打開禮盒　＋</button><div class="sample">禮盒示意圖</div></div><div class="boxmenu"><small>✦　新春限定　✦</small><h3>幸福狗聯名公益禮盒</h3>
 <div class="choice"><button aria-pressed="true" onclick="box(0)">汪汪版</button><button aria-pressed="false" onclick="box(1)">喵喵版</button></div>
-<div class="intro">上層家長茶點 ・ 下層毛孩好料</div><div class="duo">
+<div class="gift-details"><div class="intro"><strong>一盒雙層喜</strong><button type="button" onclick="revealGift('tea')">上層　家長茶點　›</button><button type="button" onclick="revealGift('pet')">下層　毛孩好料　›</button></div><div class="duo">
 <div class="tea"><div class="layer">上層・家長茶點</div><strong>五味迎春茶點</strong>
 <dl><dt>造型餅乾 <b>12 片</b></dt><dd>原味、巧克力、紅茶</dd>
 <dt>脆球餅乾 <b>8 顆</b></dt><dd>原味杏仁角、起司玉米脆片</dd></dl>
 <div class="warning">上層為人用食品，請勿餵食寵物</div></div>
 <div class="layer">下層・毛孩好料</div></div>
-<div class="contents" aria-live="polite"><div class="layer">下層・毛孩好料</div><ul id="inside"><li>關東煮｜芝麻豬血糕、燕麥魚板各 1</li><li>海苔雞鮭波卡<span>× 1</span></li><li>鹿肉凍乾<span>× 1</span></li></ul></div>
+<div class="contents" aria-live="polite"><div class="layer">下層・毛孩好料</div><ul id="inside"><li>關東煮｜芝麻豬血糕、燕麥魚板各 1</li><li>海苔雞鮭波卡<span>× 1</span></li><li>鹿肉凍乾<span>× 1</span></li></ul></div></div>
 <div class="total"><b>$899</b><del>原價 $1,199</del></div><button class="pill" id="buyBox" onclick="info('新春限定禮盒','尚未開放購買')">購買新春限定禮盒</button><a class="charity" target="_blank" rel="noopener" href="https://lovedog.tw/">幸福狗流浪中途協會官網 ↗</a></div></section>
 <div class="bazaar"><section class="shop" id="items"><h2 id="shelf">毛孩年貨精選<span class="hornline" aria-hidden="true"></span></h2><div id="products"><a href="https://www.bluebaypetfood.com/products/dog-dryfood-s30-lamb-7500"><div class="merch m1" role="img" aria-label="S30 低敏犬糧"><img alt="" src="soundbook/lamb75.webp"></div>S30 低敏犬糧<span>7.5kg 以上</span><strong>買大送小</strong><b>$1,330 <del>$1,580</del></b></a><a href="https://www.bluebaypetfood.com/products/sense-digestive-6000"><div class="merch m1" role="img" aria-label="Sense 低敏貓糧"><img alt="" src="soundbook/sense6.webp"></div>Sense 低敏貓糧<span>6kg 以上</span><strong>買大送小</strong><b>$1,229 <del>$1,480</del></b></a><a href="#items" onclick="meal();return false"><div class="merch m5" role="img" aria-label="汪汪專屬年菜組"><img alt="" src="soundbook/mealbox.webp"><img alt="" src="soundbook/duck.webp"><img alt="" src="soundbook/chicken.webp"><img alt="" src="soundbook/beef.webp"><img alt="" src="soundbook/sea.webp"></div>汪汪專屬年菜組<span>狗餐包 12 入＋凍乾 2 入</span><strong>再送犬糧 400g</strong><b>$1,888 <del>$2,380</del></b></a><a href="https://www.bluebaypetfood.com/categories/triple-purift-cat-litter"><div class="merch m2" role="img" aria-label="貓砂團貨區"><img alt="" src="soundbook/litter1.webp"><img alt="" src="soundbook/litter0.webp"></div>貓砂團貨區<span>豆腐砂、礦砂</span><strong>箱入送招財貓抓板</strong><b>單包最低 $188 起 </b></a></div></section>
 
