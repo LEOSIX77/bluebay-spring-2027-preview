@@ -683,6 +683,174 @@ header{mask-image:linear-gradient(#000 84%,transparent 98%),radial-gradient(elli
 @keyframes luckyWave{0%,49%,100%{transform:rotate(0)}10%,32%{transform:rotate(var(--reach))}21%,42%{transform:rotate(var(--curl))}}
 @keyframes woolHop{0%,24%,48%,72%,100%{translate:0 0}12%,60%{translate:0 -8%}}
 @keyframes woolBob{0%,9%,31%,57%,79%,100%{transform:translateX(-50%) rotate(-6deg)}18%,66%{transform:translate(-50%,-9%) rotate(1deg)}}
+
+#gift .box-space{aspect-ratio:1/1.26}
+#gift .box-space .tray{inset:0 auto auto 0;margin:0;transform:none;width:100%;height:100%;pointer-events:none;filter:none}
+#gift .tray .shell{display:block;position:absolute;background:url(soundbook/charity-layers.png) no-repeat;filter:none}
+#gift .box-space .tray{width:96%;left:2%;height:auto;top:7%;transition:transform .75s cubic-bezier(.25,.77,.21,1),opacity .4s;filter:drop-shadow(0 2cqw 1.6cqw #53000655)}
+#gift .tray.lid{aspect-ratio:618/469;pointer-events:auto;z-index:4}
+#gift .lid .shell{inset:0;background-size:165.7% 327.5%;background-position:49.26% 3.19%;clip-path:polygon(6.6% 0,94% 0,100% 92%,98.7% 100%,1.3% 100%,0 92%)}
+#gift .tray.lid svg{position:absolute;top:16.7%;left:46.8%;width:10.5%;height:auto}
+#gift .tray.lid:after{display:none}
+#gift .tray.lower{aspect-ratio:635/468;transform:translateY(14%) scale(.965)}
+#gift .tray.upper{aspect-ratio:635/417;transform:translateY(7%) scale(.94);z-index:2}
+#gift .lower .shell{inset:0;background-size:161.26% 328.21%;background-position:48.84% 96.35%;clip-path:polygon(6.5% 0,93.5% 0,100% 78%,98.5% 100%,1.7% 100%,0 78%)}
+#gift .upper .shell{inset:0;background-size:161.26% 368.35%;background-position:48.84% 49.42%;clip-path:polygon(6% 0,94% 0,95% 2%,100% 90%,99% 98%,97% 100%,3% 100%,1% 98%,0 90%,5% 2%)}
+#gift[data-layer] .box-space .lid{transform:translateY(-63%) rotate(-7deg) scale(.84);opacity:0;pointer-events:none}
+#gift[data-layer] .box-space .upper{transform:translate(-7%,-9%) scale(.68);pointer-events:auto}
+#gift[data-layer] .box-space .lower{transform:translate(-7%,54%) scale(.68);pointer-events:auto}
+#gift .caption{position:absolute;right:-35%;top:46%;border:1px solid #ffe3a1;background:#941922;color:#fff1c4;padding:.5em .75em;border-radius:2em;font-size:6cqw;white-space:nowrap;opacity:0;transition:opacity .25s}
+#gift[data-layer] .caption{opacity:1}
+#gift .tray[aria-pressed=true] .caption{color:#881a18;background:#ffe194}
+#gift .lift{position:absolute;width:31%;aspect-ratio:1;top:30%;left:var(--x);opacity:0;transition:transform .38s,opacity .22s;transform:scale(.45)}
+#gift .lower .lift{top:36%}
+#gift .n0{--x:4%;--angle:-12deg;--rise:-59%;--delay:.33s;--col:0%}
+#gift .n1{--x:34.5%;--angle:7deg;--rise:-94%;--delay:.44s;--col:50%}
+#gift .n2{--x:65%;--angle:14deg;--rise:-53%;--delay:.55s;--col:100%}
+#gift .lower{--row:50%}
+#gift[data-pet="1"] .lower{--row:100%}
+#gift .lift i{display:block;width:100%;height:100%;background:url(soundbook/charity-food.png) var(--col) var(--row,0%) /300% 300% no-repeat;filter:drop-shadow(0 7px 4px #62200d47)}
+#gift[data-layer] .lift{opacity:1;transform:translateY(-17%) scale(.83) rotate(var(--angle));transition:transform .55s cubic-bezier(.21,.87,.29,1.15) .24s,opacity .35s .24s}
+#gift[data-layer] .tray[aria-pressed=true] .lift{transform:translateY(var(--rise)) rotate(var(--angle)) scale(1.08);transition-delay:var(--delay)}
+#gift .box-space .openbox{bottom:6%}
+#gift .sample{bottom:0}
+@media(prefers-reduced-motion:no-preference){
+#gift[data-layer] .tray[aria-pressed=true] .lift i{animation:tidbit 2.7s ease-in-out var(--delay) infinite}
+@keyframes tidbit{50%{translate:0 -8%;rotate:4deg}}
+}
+@media(prefers-reduced-motion:reduce){#gift .box-space *{transition:none!important}}
+
+#gift .box-space .wool-dark{top:0;left:0;width:18%;transform:rotate(-18deg)}
+#gift:not([data-layer]) .box-space .tray{top:11%}
+#gift .box-space .tray{transition:transform .75s cubic-bezier(.25,.77,.21,1),opacity .4s,top .65s}
+#gift[data-layer] .box-space .upper{transform:translate(-10%,-6%) scale(.68)}
+#gift[data-layer] .box-space .lower{transform:translate(-10%,54%) scale(.68)}
+#gift .caption{right:-39%;font-size:5.85cqw}
+#gift .upper .shell{transform:perspective(170cqw) rotateX(47deg);transform-origin:50% 85%}
+#gift .lower .shell{transform:perspective(220cqw) rotateX(31deg);transform-origin:50% 91%}
+#gift:not([data-layer]) .tray .shell{transform:none}
+#gift .shell{transition:transform .65s}
+#gift .upper .lift{top:44%}
+#gift .lower .lift{top:49%}
+#gift .n0{--rise:-99%}
+#gift .n1{--rise:-127%}
+#gift .n2{--rise:-94%}
+#gift[data-layer] .tray:not([aria-pressed=true]) .lift{transform:translateY(-42%) rotate(var(--angle)) scale(.84)}
+#gift[data-layer] .lift:before{content:"";position:absolute;top:83%;left:10%;width:80%;height:23%;background:radial-gradient(ellipse,#68210e44,transparent 70%);z-index:-1}
+#gift[data-layer] .tray[aria-pressed=true] .lift:before{top:139%}
+
+
+#gift[data-layer] .tray:is(.upper,.lower) .shell{background-image:url(soundbook/charity-filled.png);transform:none;inset:auto 0 0;height:auto}
+#gift[data-layer] .upper.tray .shell{aspect-ratio:874/505;background-size:117.16% 304.16%;background-position:50% 2.22%;clip-path:polygon(0 77%,7% 8%,10% 3%,14% 1%,87% 1%,91% 3%,93% 8%,100% 77%,99% 95%,96% 99.6%,4% 99.6%,1% 95%)}
+#gift[data-layer] .lower.tray .shell{aspect-ratio:930/445;background-size:110.11% 345.17%;background-position:50% 51.33%;clip-path:polygon(7.6% 1%,92.4% 1%,99.8% 80%,98.2% 99.6%,1.6% 99.6%,.2% 80%)}
+#gift[data-layer][data-pet="1"] .lower.tray .shell{aspect-ratio:938/478;background-size:109.17% 321.34%;background-position:50% 98.1%}
+#gift[data-layer] .box-space .upper{transform:translate(-10%,-9%) scale(.69)}
+#gift[data-layer] .box-space .lower{transform:translate(-10%,49%) scale(.69)}
+#gift .lower .caption{top:60%}
+#gift .upper .caption{top:56%}
+#gift[data-layer] .tray .lift{width:20%;left:-8%;top:10%;transform:rotate(-23deg);pointer-events:none}
+#gift[data-layer] .tray .n1{left:93%;top:12%;width:17%;transform:rotate(22deg)}
+#gift[data-layer] .tray .n2{left:32%;top:-17%;width:18%}
+#gift[data-layer] .lower .lift{top:30%;width:18%}
+#gift[data-layer] .lower .n1{top:23%;left:91%}
+#gift[data-layer] .lower .n2{display:none}
+#gift[data-layer] .lower .lift i{background-image:url(soundbook/pet-bites.png);background-position:50% 100%;clip-path:inset(2%)}
+#gift[data-layer] .lower .n1 i{background-position:0 100%}
+#gift[data-layer][data-pet="1"] .lower .n0 i{background-position:0 50%}
+#gift[data-layer][data-pet="1"] .lower .n1 i{background-position:100% 100%}
+#gift[data-layer] .tray[aria-pressed=true] .lift{transform:translateY(-28%) rotate(var(--angle)) scale(1.12)}
+#gift[data-layer] .tray .lift:before{display:none}
+#gift[data-layer] .lift i{animation:tidbit 3.6s ease-in-out var(--delay) infinite}
+
+#gift .box-space{aspect-ratio:1/1.38}
+#gift:not([data-layer]) .box-space .tray{top:9%}
+#gift[data-layer] .box-space .openbox{z-index:7}
+
+#gift[data-layer=cover] .gift-details .intro{visibility:visible;opacity:1;pointer-events:auto}
+#gift:not([data-layer]) .box-space .lower{transform:translateY(32%) scale(.967)}
+#gift:not([data-layer]) .box-space .upper{transform:translateY(22%) scale(.95)}
+#gift .box-space .tray{transition:transform .62s cubic-bezier(.22,.72,.22,1),filter .45s,top .62s}
+#gift[data-layer] .box-space .tray{top:var(--y);transform:translate(-14%,-50%) scale(var(--z));opacity:1;pointer-events:auto;z-index:1;cursor:pointer;filter:drop-shadow(0 2cqw 2cqw #53000666)}
+#gift[data-layer] .box-space .lid{--y:14%;--z:.41}
+#gift[data-layer] .box-space .upper{--y:35%;--z:.46}
+#gift[data-layer] .box-space .lower{--y:74%;--z:.48}
+#gift[data-layer=cover] .box-space .upper{--y:55%}
+#gift[data-layer=cover] .box-space .lid{--y:24%;--z:.69}
+#gift[data-layer=tea] .box-space .upper{--y:44%;--z:.68}
+#gift[data-layer=pet] .box-space .lower{--y:63%;--z:.68}
+#gift[data-layer] .box-space .tray[aria-pressed=true]{z-index:3}
+#gift .tray :is(.shell,svg,.lift){transition:filter .45s,opacity .4s,transform .55s}
+#gift[data-layer] .tray[aria-pressed=false] :is(.shell,svg,.lift){filter:brightness(.57) saturate(.73)}
+#gift[data-layer] .box-space .tray .caption{left:calc(50% + 49% / var(--z));top:54%;right:auto;transform:translate(-50%,-50%) scale(calc(1 / var(--z)));opacity:1;min-width:32%;font-size:5cqw;padding:.58em .62em;text-align:center}
+#gift[data-layer] .box-space .tray[aria-pressed=false] .lift{opacity:0}
+#gift[data-layer] .box-space .upper .n2{left:83%;top:72%}
+#gift[data-layer] .box-space .upper .n1{left:86%;top:7%}
+#gift[data-layer] .box-space .lower .lift{top:31%}
+#gift[data-layer] .box-space .wool-dark{opacity:0}
+
+#gift .layer-nav,#gift .box-space .tray .caption{display:none}
+#gift[data-layer] .layer-nav{position:absolute;inset:75% 0 auto;display:flex;gap:1.5%;z-index:6}
+#gift .layer-nav button{position:static;flex:1;background:#80151b;color:#fff1c4;border:1px solid #ffc369;border-radius:2em;font:inherit;font-size:clamp(14px,4.6cqw,20px);padding:0;min-height:clamp(40px,12cqw,52px);cursor:pointer}
+#gift .layer-nav button[aria-pressed=true]{background:#ffe194;color:#881a18;box-shadow:0 3px #df8537}
+#gift[data-layer] .box-space .tray{transform:translateY(-50%) scale(var(--z));pointer-events:none}
+#gift[data-layer] .box-space .tray .shell{pointer-events:auto}
+#gift[data-layer] .box-space .lid{--y:19%;--z:.59;}
+#gift[data-layer] .box-space .upper{--y:26%;--z:.67;z-index:2}
+#gift[data-layer] .box-space .lower{--y:53%;--z:.66;}
+#gift[data-layer=cover] .box-space .upper{--y:48%;--z:.74}
+#gift[data-layer=cover] .box-space .lower{--y:55%;--z:.65}
+#gift[data-layer] .box-space .tray[aria-pressed=true]{--y:39%;--z:.91;z-index:4;filter:drop-shadow(0 3cqw 2.2cqw #40000a99)}
+#gift[data-layer=cover] .box-space .lid[aria-pressed=true]{--y:33%;--z:.92}
+#gift[data-layer=pet] .box-space .lower[aria-pressed=true]{--y:41%;--z:.91}
+#gift[data-layer] .box-space .upper .n0{left:-4%}
+#gift[data-layer] .box-space .lower .n0{left:-4%}
+#gift[data-layer] .box-space .lower .n1{left:86%}
+
+#gift .box-space .tray{left:2%;width:96%;transform-origin:center}
+#gift .box-space .layer-nav{grid-template-columns:repeat(3,minmax(0,1fr));text-align:center}
+#gift[data-layer] .box-space .layer-nav{display:grid}
+#gift .box-space .layer-nav button{box-sizing:border-box;width:100%;margin:0;padding-inline:0;text-align:center}
+#gift .box-space .openbox,#gift .box-space .sample{left:50%;transform:translateX(-50%);margin-inline:0;text-align:center}
+#gift .boxmenu :is(.intro,.layer,.tea>strong,.total){text-align:center;margin-inline:auto}
+
+#gift:not([data-layer]) .box-space .lower{transform:translateY(32%) scale(.94)}
+#gift:not([data-layer]) .box-space .lower .shell{background-size:161.26% 475%;background-position:48.84% 96.78%;clip-path:polygon(5% 0,95% 0,100% 68%,98.5% 100%,1.7% 100%,0 68%)}
+#gift:not([data-layer]) .box-space .upper{transform:translateY(10%) scale(.9)}
+#gift:not([data-layer]) .box-space .lid{transform:translateY(2%);filter:drop-shadow(0 1.2cqw .75cqw #55111866)}
+
+#gift .box-space>.gift-spray{position:absolute;left:50%;top:-2%;width:132%;height:auto;pointer-events:none;transform:translateX(-50%);transform-origin:50% 90%}
+#gift:is([data-layer=tea],[data-layer=pet]) .gift-spray .inner{opacity:0}
+#gift .gift-spray .inner{transition:opacity .3s}
+#gift .box-space .wool-dark{display:none}
+@media(max-width:760px){#gift .box-space>.gift-spray{width:115%;top:0}}
+@media(prefers-reduced-motion:no-preference){
+#gift[data-layer] .gift-spray{animation:unboxParty .72s ease-out}
+@keyframes unboxParty{0%{transform:translateX(-50%) scale(.66)}70%{transform:translateX(-50%) scale(1.025)}100%{transform:translateX(-50%)}}
+}
+
+#gift .crumb{position:absolute;display:block;pointer-events:none;transform:rotate(var(--a)) scale(.35);opacity:0;transition:transform .53s,opacity .28s;filter:drop-shadow(0 4px 3px #62200d47)}
+#gift .crumb svg{display:block;width:100%;height:auto;overflow:hidden}
+#gift[data-layer=pet]:not([data-pet="1"]) .crumb.dog,#gift[data-layer=pet][data-pet="1"] .crumb.cat{opacity:1;transform:rotate(var(--a)) scale(1)}
+#gift[data-layer] .box-space .upper .n0{width:21%;left:-4%;top:16%;--angle:-28deg}
+#gift[data-layer] .box-space .upper .n1{width:13%;left:89%;top:32%;--angle:20deg}
+#gift[data-layer] .box-space .upper .n2{width:12%;left:73%;top:-3%;--angle:-38deg}
+@media(prefers-reduced-motion:no-preference){
+#gift[data-layer=pet] .crumb svg{animation:scatterBob var(--d) ease-in-out var(--wait) infinite}
+#gift[data-layer=tea] .upper .n1 i{animation:scatterBob 3.9s ease-in-out -1.5s infinite}
+#gift[data-layer=tea] .upper .n2 i{animation:scatterBob 3.2s ease-in-out -.65s infinite reverse}
+@keyframes scatterBob{0%,100%{transform:translate(0,4%) rotate(-4deg)}48%{transform:translate(7%,-17%) rotate(7deg)}}
+}
+
+@media(prefers-reduced-motion:no-preference){
+#gift[data-layer] .gift-spray{animation:none}
+#gift .longfoil{transform-origin:138px 130px;animation:foilWave 4.65s ease-in-out infinite alternate}
+#gift .shortfoil{transform-origin:268px 118px;animation:foilWave 3.35s ease-in-out -1s infinite alternate-reverse}
+#gift .drift{animation:foilDrift var(--period) ease-in-out infinite alternate}
+#gift[data-layer] .toss{animation:foilToss .8s cubic-bezier(.18,.82,.26,1.15) var(--lag) backwards}
+@keyframes foilToss{from{transform:translate(var(--from),var(--rise)) scale(.28) rotate(90deg);opacity:0}to{opacity:1}}
+@keyframes foilWave{from{transform:rotate(-4deg) skewX(-2deg)}to{transform:rotate(5deg) skewX(3deg)}}
+@keyframes foilDrift{from{transform:translate(-2px,4px) rotate(var(--turn))}to{transform:translate(4px,-6px) rotate(calc(-1 * var(--turn)))}}
+}
 </style><main><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><filter id="cloud-fill" color-interpolation-filters="sRGB"><feGaussianBlur in="SourceAlpha" stdDeviation="1.5" result="soft"/><feComponentTransfer in="soft" result="mask"><feFuncA type="linear" slope="5" intercept="-0.32"/></feComponentTransfer><feFlood flood-color="#ffe4c5" result="cream"/><feComposite in="cream" in2="mask" operator="in" result="solid"/><feMerge><feMergeNode in="solid"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs></svg><header role="img" aria-label="倍力 2027 新春交響樂，四波好康過好年"><div aria-hidden="true" class="bb-art"><img class="h-sky" alt="" src="soundbook/sky.webp" style="--x:0.0000%;--y:0.0000%;--w:100.0000%;--mx:0%;--my:0%;--mw:0%">
 <img class="h-clouds" alt="" src="soundbook/clouds.webp" style="--x:0.0000%;--y:37.3626%;--w:100.0000%;--mx:-43%;--my:62%;--mw:192%">
 <img class="h-dog" alt="" src="soundbook/dog.webp" style="--x:74.4584%;--y:25.2747%;--w:16.1060%;--mx:55%;--my:55%;--mw:33%">
@@ -715,28 +883,20 @@ header{mask-image:linear-gradient(#000 84%,transparent 98%),radial-gradient(elli
 <section id="dates"><div id="offer" class="stage" data-song="0"><img class="base" src="soundbook/clouds.webp"><img src="soundbook/notes.webp" style="width:19%;left:0%;top:2%;z-index:-1"><img src="soundbook/fire2.webp" style="width:12%;right:4%;top:3%"><div class="copy" aria-live="polite"><b>1/5–1/19　活動預告</b><h3>買大包，送小包</h3><p>指定飼料買大包，送 400g 隨身包。</p><a class="shopgo" href="https://www.bluebaypetfood.com/categories/dog-dryfood-s30">選購 S30 低敏犬糧 →</a></div><div class="band"><img src="soundbook/fooddog.webp"><img src="soundbook/fooddog.webp"><span class="small400" role="img" aria-label="雞肉燕麥 400g 隨身包"></span><img src="soundbook/catcloud.webp"></div></div><div class="waves"><h2><img class="spring-art wool" src="soundbook/wool.png" alt="" aria-hidden="true">新春四波好康<span class="hornline" aria-hidden="true"></span></h2><nav><button disabled><span>1/5–1/19</span>年前囤糧<em>指定飼料買大送小</em><small>尚未解鎖</small></button><button disabled><span>1/20–2/2</span>團圓加菜<em>新品零食・羊年澎派包</em><small>尚未解鎖</small></button><button disabled><span>2/4–2/10</span>新春好禮<em>簽到＋LINE 轉盤</em><small>尚未解鎖</small></button><button disabled><span>2/11–2/15</span>開工回饋<em>點數回饋 8% 起</em><small>尚未解鎖</small></button></nav></div>
 </section>
 <div class="holiday"><div class="walk"><section class="gifts" id="gift"><svg class="garland" viewBox="0 0 1000 150" preserveAspectRatio="none" aria-hidden="true"><defs><g id="lantern"><path d="M0-80V85" stroke="#ae231c" stroke-width="3"/><path d="M-5 52H5L8 87H-8Z" fill="#f7ad28"/><ellipse rx="42" ry="36" fill="#ee4731"/><g stroke="#ffb049" fill="none" stroke-width="2"><ellipse rx="28" ry="36"/><ellipse rx="11" ry="36"/></g><path d="M-15-37H15M-15 37H15" stroke="#b82821" stroke-width="8"/><circle cy="48" r="6" fill="#ffe39c"/></g></defs>
-<path d="M-30-10Q500 127 1030-10" fill="none" stroke="#cb653c" stroke-width="2"/><use href="#lantern" transform="translate(72 60) scale(1)"/><use href="#lantern" transform="translate(192 64) scale(0.76)"/><use href="#lantern" transform="translate(305 73) scale(0.54)"/><use href="#lantern" transform="translate(400 77) scale(0.43)"/><use href="#lantern" transform="translate(500 84) scale(0.57)"/><use href="#lantern" transform="translate(600 77) scale(0.43)"/><use href="#lantern" transform="translate(695 73) scale(0.54)"/><use href="#lantern" transform="translate(808 64) scale(0.76)"/><use href="#lantern" transform="translate(928 60) scale(1)"/></svg><div class="box-space"><img class="spring-art wool-dark" src="soundbook/wool-dark.png" alt="" aria-hidden="true"><button class="tray lower" type="button" aria-label="下層・毛孩好料"><svg viewBox="0 0 400 160" aria-hidden="true">
- <path d="M2 99L40 5H360L398 99V148Q398 156 389 156H11Q2 156 2 148Z" fill="#a51818" stroke="#ffca70" stroke-width="3"/>
- <path class="face" d="M5 101H395V149H5Z" fill="#b8201d"/>
- <path d="M4 100L41 6H359L396 100Z" fill="#e9472a" stroke="#ffd778" stroke-width="3"/>
- <path d="M21 90L51 16H349L379 90Z" fill="#772021" stroke="#ffb74d" stroke-width="2"/><g transform="translate(100 54) rotate(-5)"><rect x="-39" y="-29" width="78" height="58" rx="4" fill="#e57540"/><path d="M-35-23H35M-35 23H35" stroke="#fff4c8" stroke-width="2"/><path d="M-14-4C-26-19-31 0-23 0C-31 10-19 17-14 4H14C24 18 32 3 23 0C33-9 21-16 14-4Z" fill="#fff6d8"/></g><g transform="translate(200 54) rotate(4)"><rect x="-39" y="-29" width="78" height="58" rx="4" fill="#429598"/><path d="M-35-23H35M-35 23H35" stroke="#fff4c8" stroke-width="2"/><path d="M-14-4C-26-19-31 0-23 0C-31 10-19 17-14 4H14C24 18 32 3 23 0C33-9 21-16 14-4Z" fill="#fff6d8"/></g><g transform="translate(300 54) rotate(-4)"><rect x="-39" y="-29" width="78" height="58" rx="4" fill="#e6ad44"/><path d="M-35-23H35M-35 23H35" stroke="#fff4c8" stroke-width="2"/><path d="M-14-4C-26-19-31 0-23 0C-31 10-19 17-14 4H14C24 18 32 3 23 0C33-9 21-16 14-4Z" fill="#fff6d8"/></g></svg><label>下層・毛孩好料　›</label></button><button class="tray upper" type="button" aria-label="上層・家長茶點"><svg viewBox="0 0 400 160" aria-hidden="true">
- <path d="M2 99L40 5H360L398 99V148Q398 156 389 156H11Q2 156 2 148Z" fill="#a51818" stroke="#ffca70" stroke-width="3"/>
- <path class="face" d="M5 101H395V149H5Z" fill="#b8201d"/>
- <path d="M4 100L41 6H359L396 100Z" fill="#e9472a" stroke="#ffd778" stroke-width="3"/>
- <path d="M21 90L51 16H349L379 90Z" fill="#772021" stroke="#ffb74d" stroke-width="2"/><g transform="translate(84 36) scale(1 .67)"><circle r="25" fill="#ffdb8c" stroke="#f5b960" stroke-width="3"/><path d="M-8 4Q0-12 8 4T0 12T-8 4M-10-5h1M-4-11h1M4-11h1M10-5h1" fill="#a6532a" stroke="#a6532a" stroke-linecap="round" stroke-width="5"/></g><g transform="translate(142 36) scale(1 .67)"><circle r="25" fill="#c47b45" stroke="#f5b960" stroke-width="3"/><path d="M-8 4Q0-12 8 4T0 12T-8 4M-10-5h1M-4-11h1M4-11h1M10-5h1" fill="#a6532a" stroke="#a6532a" stroke-linecap="round" stroke-width="5"/></g><g transform="translate(200 36) scale(1 .67)"><circle r="25" fill="#f6b950" stroke="#f5b960" stroke-width="3"/><path d="M-8 4Q0-12 8 4T0 12T-8 4M-10-5h1M-4-11h1M4-11h1M10-5h1" fill="#a6532a" stroke="#a6532a" stroke-linecap="round" stroke-width="5"/></g><g transform="translate(258 36) scale(1 .67)"><circle r="25" fill="#ffdb8c" stroke="#f5b960" stroke-width="3"/><path d="M-8 4Q0-12 8 4T0 12T-8 4M-10-5h1M-4-11h1M4-11h1M10-5h1" fill="#a6532a" stroke="#a6532a" stroke-linecap="round" stroke-width="5"/></g><g transform="translate(316 36) scale(1 .67)"><circle r="25" fill="#c47b45" stroke="#f5b960" stroke-width="3"/><path d="M-8 4Q0-12 8 4T0 12T-8 4M-10-5h1M-4-11h1M4-11h1M10-5h1" fill="#a6532a" stroke="#a6532a" stroke-linecap="round" stroke-width="5"/></g><g transform="translate(84 70) scale(1 .67)"><circle r="25" fill="#ffdb8c" stroke="#f5b960" stroke-width="3"/><path d="M-8 4Q0-12 8 4T0 12T-8 4M-10-5h1M-4-11h1M4-11h1M10-5h1" fill="#a6532a" stroke="#a6532a" stroke-linecap="round" stroke-width="5"/></g><g transform="translate(142 70) scale(1 .67)"><circle r="25" fill="#c47b45" stroke="#f5b960" stroke-width="3"/><path d="M-8 4Q0-12 8 4T0 12T-8 4M-10-5h1M-4-11h1M4-11h1M10-5h1" fill="#a6532a" stroke="#a6532a" stroke-linecap="round" stroke-width="5"/></g><g transform="translate(200 70) scale(1 .67)"><circle r="25" fill="#f6b950" stroke="#f5b960" stroke-width="3"/><path d="M-8 4Q0-12 8 4T0 12T-8 4M-10-5h1M-4-11h1M4-11h1M10-5h1" fill="#a6532a" stroke="#a6532a" stroke-linecap="round" stroke-width="5"/></g><g transform="translate(258 70) scale(1 .67)"><circle r="25" fill="#ffdb8c" stroke="#f5b960" stroke-width="3"/><path d="M-8 4Q0-12 8 4T0 12T-8 4M-10-5h1M-4-11h1M4-11h1M10-5h1" fill="#a6532a" stroke="#a6532a" stroke-linecap="round" stroke-width="5"/></g><g transform="translate(316 70) scale(1 .67)"><circle r="25" fill="#c47b45" stroke="#f5b960" stroke-width="3"/><path d="M-8 4Q0-12 8 4T0 12T-8 4M-10-5h1M-4-11h1M4-11h1M10-5h1" fill="#a6532a" stroke="#a6532a" stroke-linecap="round" stroke-width="5"/></g></svg><label>上層・家長茶點　›</label></button><button class="tray lid" data-empty="" type="button" aria-label="打開禮盒"><svg viewBox="0 0 400 160" aria-hidden="true">
- <path d="M2 99L40 5H360L398 99V148Q398 156 389 156H11Q2 156 2 148Z" fill="#a51818" stroke="#ffca70" stroke-width="3"/>
- <path class="face" d="M5 101H395V149H5Z" fill="#b8201d"/>
- <path d="M4 100L41 6H359L396 100Z" fill="#e9472a" stroke="#ffd778" stroke-width="3"/>
- <path d="M21 91L50 14H350L379 91Z" fill="#d72c23" stroke="#ffcc63" stroke-width="2"/>
-<path d="M6 105H394V148H6Z" fill="#dc3924"/><path d="M21 53H379M5 127H395" stroke="#ffbc4e" stroke-width="17"/><path d="M200 5V156" stroke="#ffd46a" stroke-width="35"/>
-<g fill="#ffbd3c" stroke="#ffed9d" stroke-width="3"><path d="M200 51Q145-24 124 24T200 51Q254-24 276 24T200 51"/><circle cx="200" cy="53" r="30" fill="#a51a1a"/></g>
-<g fill="#ffdf81"><ellipse cx="200" cy="60" rx="13" ry="9"/><circle cx="186" cy="48" r="4"/><circle cx="195" cy="42" r="4"/><circle cx="205" cy="42" r="4"/><circle cx="214" cy="48" r="4"/></g></svg><label>打開禮盒　›</label></button><button type="button" class="openbox">打開禮盒　＋</button><div class="sample">禮盒示意圖</div></div><div class="boxmenu"><small>✦　新春限定　✦</small><h3>幸福狗聯名公益禮盒</h3>
+<path d="M-30-10Q500 127 1030-10" fill="none" stroke="#cb653c" stroke-width="2"/><use href="#lantern" transform="translate(72 60) scale(1)"/><use href="#lantern" transform="translate(192 64) scale(0.76)"/><use href="#lantern" transform="translate(305 73) scale(0.54)"/><use href="#lantern" transform="translate(400 77) scale(0.43)"/><use href="#lantern" transform="translate(500 84) scale(0.57)"/><use href="#lantern" transform="translate(600 77) scale(0.43)"/><use href="#lantern" transform="translate(695 73) scale(0.54)"/><use href="#lantern" transform="translate(808 64) scale(0.76)"/><use href="#lantern" transform="translate(928 60) scale(1)"/></svg><div class="box-space"><svg class="gift-spray" aria-hidden="true" viewBox="0 0 400 180"><defs><clipPath id="curlOnly"><path d="M4 49H216V236H145L67 169H4Z"/></clipPath><filter id="giftInk"><feComponentTransfer><feFuncA type="linear" slope="2.6" intercept="-1.6"/></feComponentTransfer></filter><image id="festivePrint" width="1254" height="1254" href="soundbook/gift-confetti.png"/><linearGradient id="foil"><stop stop-color="#ef9c26"/><stop offset=".26" stop-color="#ffe991"/><stop offset=".43" stop-color="#ffbd3d"/><stop offset=".71" stop-color="#fff1a4"/><stop offset="1" stop-color="#f9af36"/></linearGradient></defs>
+<g fill="url(#foil)">
+<g class="longfoil"><path d="M138 130 C77 70 10 117 25 70 Q29 66 39 70 C22 105 96 68 138 130"/>
+<path fill="#cc681a" d="M25 70 C30 51 80 66 71 42 L83 44 C97 73 38 60 28 84Z"/>
+<path d="M71 42 Q67 24 23 42 L19 29 Q70 9 83 44 Q78 40 71 42"/></g>
+<g class="shortfoil"><path d="M268 118 Q297 74 345 71 C370 69 374 59 365 48 L357 57 C364 69 304 54 268 118"/>
+<path fill="#de7b21" d="M365 48 Q359 43 346 46 L339 58 Q351 55 360 61Z"/>
+<path d="M339 58 Q325 44 350 21 L362 28 Q341 39 346 46Z"/></g></g><g class="outer" transform="translate(99 31) rotate(-18)"><g class="toss" style="--from:54.540000000000006px;--rise:93px;--lag:0ms;--period:3.0s;--turn:16deg"><g class="drift"><svg x="-11.5" y="-10.47983870967742" width="23" height="20.95967741935484" viewBox="25 219 124 113" overflow="hidden"><use href="#festivePrint" filter="url(#giftInk)"/></svg></g></g></g><g class="outer" transform="translate(35 122) rotate(-31)"><g class="toss" style="--from:89.10000000000001px;--rise:2px;--lag:113ms;--period:3.19s;--turn:-16deg"><g class="drift"><svg x="-10.0" y="-11.333333333333334" width="20" height="22.666666666666668" viewBox="939 37 120 136" overflow="hidden"><use href="#festivePrint" filter="url(#giftInk)"/></svg></g></g></g><g class="outer" transform="translate(304 25) rotate(24)"><g class="toss" style="--from:-56.160000000000004px;--rise:99px;--lag:226ms;--period:3.38s;--turn:16deg"><g class="drift"><svg x="-14.5" y="-16.433333333333334" width="29" height="32.86666666666667" viewBox="939 37 120 136" overflow="hidden"><use href="#festivePrint" filter="url(#giftInk)"/></svg></g></g></g><g class="outer" transform="translate(378 88) rotate(37)"><g class="toss" style="--from:-96.12px;--rise:36px;--lag:339ms;--period:3.5700000000000003s;--turn:-16deg"><g class="drift"><svg x="-8.5" y="-7.745967741935484" width="17" height="15.491935483870968" viewBox="25 219 124 113" overflow="hidden"><use href="#festivePrint" filter="url(#giftInk)"/></svg></g></g></g><g class="outer" transform="translate(15 58) rotate(7)"><g class="toss" style="--from:99.9px;--rise:66px;--lag:112ms;--period:3.76s;--turn:16deg"><g class="drift"><svg x="-5.5" y="-5.84375" width="11" height="11.6875" viewBox="226 26 64 68" overflow="hidden"><use href="#festivePrint" filter="url(#giftInk)"/></svg></g></g></g><g class="outer" transform="translate(114 17) rotate(8)"><g class="toss" style="--from:46.440000000000005px;--rise:107px;--lag:225ms;--period:3.95s;--turn:-16deg"><g class="drift"><svg x="-5.0" y="-5.3125" width="10" height="10.625" viewBox="226 26 64 68" overflow="hidden"><use href="#festivePrint" filter="url(#giftInk)"/></svg></g></g></g><g class="outer" transform="translate(61 113) rotate(-9)"><g class="toss" style="--from:75.06px;--rise:11px;--lag:338ms;--period:4.140000000000001s;--turn:16deg"><g class="drift"><svg x="-7.5" y="-7.96875" width="15" height="15.9375" viewBox="226 26 64 68" overflow="hidden"><use href="#festivePrint" filter="url(#giftInk)"/></svg></g></g></g><g class="outer" transform="translate(326 98) rotate(14)"><g class="toss" style="--from:-68.04px;--rise:26px;--lag:111ms;--period:4.33s;--turn:-16deg"><g class="drift"><svg x="-10.0" y="-10.625" width="20" height="21.25" viewBox="226 26 64 68" overflow="hidden"><use href="#festivePrint" filter="url(#giftInk)"/></svg></g></g></g><g class="outer" transform="translate(368 108) rotate(11)"><g class="toss" style="--from:-90.72px;--rise:16px;--lag:224ms;--period:4.52s;--turn:16deg"><g class="drift"><svg x="-4.5" y="-4.78125" width="9" height="9.5625" viewBox="226 26 64 68" overflow="hidden"><use href="#festivePrint" filter="url(#giftInk)"/></svg></g></g></g><g class="inner" transform="translate(228 25) rotate(15)"><g class="toss" style="--from:-15.120000000000001px;--rise:99px;--lag:337ms;--period:4.71s;--turn:-16deg"><g class="drift"><svg x="-8.5" y="-7.745967741935484" width="17" height="15.491935483870968" viewBox="25 219 124 113" overflow="hidden"><use href="#festivePrint" filter="url(#giftInk)"/></svg></g></g></g><g class="inner" transform="translate(172 22) rotate(8)"><g class="toss" style="--from:15.120000000000001px;--rise:102px;--lag:110ms;--period:4.9s;--turn:16deg"><g class="drift"><svg x="-7.5" y="-7.96875" width="15" height="15.9375" viewBox="226 26 64 68" overflow="hidden"><use href="#festivePrint" filter="url(#giftInk)"/></svg></g></g></g></svg><img class="spring-art wool-dark" src="soundbook/wool-dark.png" alt="" aria-hidden="true"><button type="button" class="tray lower" aria-label="毛孩好料"><span class="shell"></span><span class="crumb dog" aria-hidden="true" style="width:21%;left:-6%;top:23%;--a:-26deg;--d:2.8s;--wait:-0.0s"><svg viewBox="428 880 230 140" overflow="hidden"><image href="soundbook/pet-bites.png" width="1254" height="1254"/></svg></span><span class="crumb dog" aria-hidden="true" style="width:9%;left:87%;top:15%;--a:19deg;--d:3.21s;--wait:-0.63s"><svg viewBox="15 903 183 147" overflow="hidden"><image href="soundbook/pet-bites.png" width="1254" height="1254"/></svg></span><span class="crumb dog" aria-hidden="true" style="width:13%;left:94%;top:36%;--a:-32deg;--d:3.6199999999999997s;--wait:-1.26s"><svg viewBox="209 1064 182 147" overflow="hidden"><image href="soundbook/pet-bites.png" width="1254" height="1254"/></svg></span><span class="crumb dog" aria-hidden="true" style="width:6%;left:11%;top:6%;--a:33deg;--d:4.029999999999999s;--wait:-1.8900000000000001s"><svg viewBox="20 904 175 142" overflow="hidden"><image href="soundbook/pet-bites.png" width="1254" height="1254"/></svg></span><span class="crumb dog" aria-hidden="true" style="width:10%;left:76%;top:28%;--a:31deg;--d:4.4399999999999995s;--wait:-2.52s"><svg viewBox="428 880 230 140" overflow="hidden"><image href="soundbook/pet-bites.png" width="1254" height="1254"/></svg></span><span class="crumb cat" aria-hidden="true" style="width:14%;left:-5%;top:24%;--a:-24deg;--d:2.8s;--wait:-0.0s"><svg viewBox="846 907 184 161" overflow="hidden"><image href="soundbook/pet-bites.png" width="1254" height="1254"/></svg></span><span class="crumb cat" aria-hidden="true" style="width:8%;left:11%;top:5%;--a:18deg;--d:3.21s;--wait:-0.63s"><svg viewBox="846 907 184 161" overflow="hidden"><image href="soundbook/pet-bites.png" width="1254" height="1254"/></svg></span><span class="crumb cat" aria-hidden="true" style="width:23%;left:80%;top:19%;--a:21deg;--d:3.6199999999999997s;--wait:-1.26s"><svg viewBox="18 465 362 120" overflow="hidden"><image href="soundbook/pet-bites.png" width="1254" height="1254"/></svg></span><span class="crumb cat" aria-hidden="true" style="width:7%;left:98%;top:51%;--a:-50deg;--d:4.029999999999999s;--wait:-1.8900000000000001s"><svg viewBox="847 902 181 165" overflow="hidden"><image href="soundbook/pet-bites.png" width="1254" height="1254"/></svg></span><span class="caption">毛孩好料 ›</span></button><button type="button" class="tray upper" aria-label="家長茶點"><span class="shell"></span><span aria-hidden="true" class="lift n0"><i></i></span><span aria-hidden="true" class="lift n1"><i></i></span><span aria-hidden="true" class="lift n2"><i></i></span><span class="caption">家長茶點 ›</span></button><button type="button" class="tray lid" aria-label="打開禮盒"><span class="shell"></span><svg viewBox="0 0 100 49" aria-hidden="true"><path fill="#134a8b" d="M0 23L49 0L100 22V49H0Z"/><text x="50" y="38" text-anchor="middle" style="font:bold 17px Georgia;fill:white">BLUE BAY</text></svg><span class="caption">封蓋插畫 ›</span></button><div class="layer-nav"><button type="button" data-view="cover" onclick="revealGift('cover')">封蓋插畫</button><button type="button" data-view="tea" onclick="revealGift('tea')">家長茶點</button><button type="button" data-view="pet" onclick="revealGift('pet')">毛孩好料</button></div><button type="button" class="openbox">打開禮盒　＋</button><div class="sample">內容物為示意，數量依清單為準</div></div><div class="boxmenu"><small>✦　新春限定　✦</small><h3>幸福狗聯名公益禮盒</h3>
 <div class="choice"><button aria-pressed="true" onclick="box(0)">汪汪版</button><button aria-pressed="false" onclick="box(1)">喵喵版</button></div>
-<div class="gift-details"><div class="intro"><strong>一盒雙層喜</strong><button type="button" onclick="revealGift('tea')">上層　家長茶點　›</button><button type="button" onclick="revealGift('pet')">下層　毛孩好料　›</button></div><div class="duo">
-<div class="tea"><div class="layer">上層・家長茶點</div><strong>五味迎春茶點</strong>
+<div class="gift-details"><div class="intro"><strong>一盒雙層喜</strong><button type="button" onclick="revealGift('tea')">中層　家長茶點　›</button><button type="button" onclick="revealGift('pet')">下層　毛孩好料　›</button></div><div class="duo">
+<div class="tea"><div class="layer">中層・家長茶點</div><strong>五味迎春茶點</strong>
 <dl><dt>造型餅乾 <b>12 片</b></dt><dd>原味、巧克力、紅茶</dd>
 <dt>脆球餅乾 <b>8 顆</b></dt><dd>原味杏仁角、起司玉米脆片</dd></dl>
-<div class="warning">上層為人用食品，請勿餵食寵物</div></div>
+<div class="warning">中層為人用食品，請勿餵食寵物</div></div>
 <div class="layer">下層・毛孩好料</div></div>
 <div class="contents" aria-live="polite"><div class="layer">下層・毛孩好料</div><ul id="inside"><li>關東煮｜芝麻豬血糕、燕麥魚板各 1</li><li>海苔雞鮭波卡<span>× 1</span></li><li>鹿肉凍乾<span>× 1</span></li></ul></div></div>
 <div class="total"><b>$899</b><del>原價 $1,199</del></div><button class="pill" id="buyBox" onclick="info('新春限定禮盒','尚未開放購買')">購買新春限定禮盒</button><a class="charity" target="_blank" rel="noopener" href="https://lovedog.tw/">幸福狗流浪中途協會官網 ↗</a></div></section>
@@ -762,20 +922,22 @@ header{mask-image:linear-gradient(#000 84%,transparent 98%),radial-gradient(elli
 const fortunePair=document.querySelector('.fortune-pair');
 new IntersectionObserver(([e])=>fortunePair.classList.toggle('playing',e.isIntersecting)).observe(fortunePair);
 const choices=document.querySelectorAll('.choice button'),dogList=document.querySelector('#inside').innerHTML
-function box(i){choices.forEach((el,k)=>el.setAttribute('aria-pressed',i===k));q('#inside').innerHTML=i?'<li>鮭魚菲力<span>× 1</span></li><li>鮮貝雞丁<span>× 1</span></li><li>海島罐<span>× 2</span></li>':dogList;revealGift('pet')}
+function box(i){giftPanel.dataset.pet=i;choices.forEach((el,k)=>el.setAttribute('aria-pressed',i===k));q('#inside').innerHTML=i?'<li>鮭魚菲力<span>× 1</span></li><li>鮮貝雞丁<span>× 1</span></li><li>海島罐<span>× 2</span></li>':dogList;revealGift('pet')}
 const giftPanel=document.querySelector('#gift'),giftButton=name=>giftPanel.querySelector('.'+name);
 function revealGift(layer){
+ giftPanel.querySelectorAll('.layer-nav button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===layer)));
  if(layer)giftPanel.dataset.layer=layer;else delete giftPanel.dataset.layer;
  for(const [key,value] of [['upper','tea'],['lower','pet']]){
  const btn=giftButton(key);btn.disabled=!layer;btn.setAttribute('aria-pressed',String(value===layer))}
- giftButton('lid').disabled=!!layer;
+ giftButton('lid').setAttribute('aria-pressed',String(layer==='cover'));
+ giftButton('lid').setAttribute('aria-label',layer?'封蓋插畫':'打開禮盒');
  giftButton('openbox').textContent=layer?'收起禮盒　−':'打開禮盒　＋';
  giftButton('openbox').setAttribute('aria-expanded',String(!!layer));
 }
-giftButton('lid').onclick=()=>{revealGift('tea');giftButton('upper').focus({preventScroll:true})};
+giftButton('lid').onclick=()=>revealGift('cover');
 giftButton('upper').onclick=()=>revealGift('tea');
 giftButton('lower').onclick=()=>revealGift('pet');
-giftButton('openbox').onclick=()=>revealGift(giftPanel.dataset.layer?'':'tea');
+giftButton('openbox').onclick=()=>revealGift(giftPanel.dataset.layer?'':'cover');
 revealGift('');
 
 function info(title,content){q('dialog h3').textContent=title;q('#summary').innerHTML=content;q('dialog').showModal()}
