@@ -1,0 +1,98 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>新春交響樂 · 活動頁匯出</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ef;color:#242f41;font:15px/1.55 system-ui,"Microsoft JhengHei",sans-serif}button,input,textarea{font:inherit;color:inherit}button,a{cursor:pointer}a{color:#73583b}button{border:1px solid #d9d7d0;background:white;border-radius:9px;padding:10px 15px;font-weight:650}button:hover{background:#fff3db}button:disabled{opacity:.5;cursor:wait}header{background:#8d171d;color:#ffebbd}header>div,main{max-width:1400px;margin:auto;padding:0 4vw}header>div,.row{display:flex;align-items:center;gap:12px;justify-content:space-between}header>div{height:64px}header a{color:#ffedcd;text-decoration:none}header b{letter-spacing:.12em}h1{font-size:clamp(24px,3vw,34px);margin:0}p{margin:5px 0;color:#656970}.heading{padding:26px 0;display:flex;align-items:center;gap:16px}.heading img{width:69px;height:65px;object-fit:contain}main{padding-bottom:100px}.grid{display:grid;grid-template-columns:minmax(360px, .94fr) 1.2fr;gap:26px;align-items:start}aside,section{background:#fff;border:1px solid #e0ded6;border-radius:15px;overflow:hidden}aside{position:sticky;top:15px}aside>.row,section>.row{padding:16px 20px}summary{cursor:pointer;font-weight:700;padding:16px 20px;list-style:none;border-top:1px solid #ebe8e0}summary:after{content:'＋';float:right}details[open] summary:after{content:'−'}details[open] summary{color:#a01c22;background:#fff6e5}summary span{color:#976424;margin-right:15px;font:600 14px Georgia}label{display:block;margin:15px 20px 19px;font-weight:600}small{color:#936331;font-weight:400;margin-left:7px}input{font-size:15px;font-weight:400;width:100%;padding:11px;border:1px solid #d5d6d9;background:#fbfbfa;border-radius:8px;margin-top:6px}input:invalid{border-color:#b01919}input:focus{outline:2px solid #ae7023}#meter{color:#962129;font-weight:700}.stage{height:clamp(340px,calc(100dvh - 388px),710px);background:#e3e8eb;display:flex;justify-content:center;overflow:hidden}iframe{width:100%;border:0;background:#fff}iframe.phone{max-width:390px}aside p{padding:10px 18px;font-size:13px}footer{position:fixed;bottom:0;background:#fff;width:100%;box-shadow:0 -3px 20px #34270b0e;border-top:1px solid #e8e6de;padding:14px 4vw;z-index:4}footer .row{max-width:1290px;margin:auto;justify-content:flex-end}#note{margin-right:auto;font-size:14px}.primary{background:#ad2327;color:white;border-color:#ad2327;padding-inline:23px}.primary:hover{background:#87151e}.plain{padding:4px 6px;border:0;background:transparent;font-size:14px}.mode{display:flex;gap:6px}.mode button{padding:6px 10px;font-size:14px}button[aria-pressed=true]{background:#25374c;color:white}dialog{width:min(720px,94%);border:0;border-radius:14px;padding:22px}dialog::backdrop{background:#14203380}textarea{width:100%;height:48vh;margin:16px 0;font:13px monospace}
+@media(max-width:870px){.grid{display:flex;flex-direction:column;gap:16px}section,aside{width:100%}aside{position:static}footer .row{gap:6px;flex-wrap:wrap}footer button{flex:1;font-size:14px;white-space:nowrap;padding:11px 6px}footer .primary{padding-inline:6px;flex:1.9;font-size:13px}#download,#code{font-size:12px}#note{width:100%;font-size:13px}main{padding-bottom:145px}header b{font-size:13px}.heading img{width:49px}.heading{padding:20px 0}input{font-size:16px}header a{font-size:13px}}
+</style>
+<header><div><b>BLUE BAY　/　2027 新春</b><a id="original" target="_blank" rel="noopener">查看公開頁 ↗</a></div></header>
+<main><div class="heading"><img alt="" src="soundbook/wool-ll.webp"><div><h1>新春交響樂 · 活動頁匯出</h1><p>填好網址，再複製到 SHOPLINE 自訂 HTML 區塊。修改只留在這個分頁，重新整理會重設。</p></div></div>
+<div class="grid"><section><div class="row"><b>導購連結　<span id="meter"></span></b><button class="plain" id="reset">還原預設值</button></div><div id="fields"></div></section>
+<aside><div class="row"><b>頁面預覽</b><div class="mode"><button id="wide" aria-pressed="false">桌機</button><button id="mobile" aria-pressed="true">手機</button></div></div><div class="stage"><iframe title="活動頁預覽" class="phone" sandbox="allow-scripts allow-same-origin"></iframe></div><p>預覽可操作禮盒，外部導購已停用。匯出保留動效，圖片由公開站載入，使用環境須支援 JavaScript。</p></aside></div></main>
+<footer><div class="row"><span role="status" id="note">讀取活動頁中…</span><button disabled id="code">看原始碼</button><button disabled id="download">下載完整網頁</button><button disabled id="copy" class="primary">複製 SHOPLINE HTML</button></div></footer>
+<dialog><div class="row"><b>SHOPLINE HTML</b><button id="close">關閉</button></div><textarea aria-label="HTML 原始碼" readonly></textarea><button id="select">全選原始碼</button></dialog>
+<script>
+const $=s=>document.querySelector(s),base='https://leosix77.github.io/bluebay-spring-2027-preview/',frame=$('iframe');
+const groups=[
+ ['四波活動導購','年前囤糧 · S30 低敏犬糧','團圓加菜 · 犬貓零食','新春好禮 · LINE 好友','開工回饋 · 熱銷商品'],
+ ['公益禮盒','新春限定禮盒（汪汪、喵喵共用）','幸福狗流浪中途協會'],
+ ['毛孩年貨精選','S30 低敏犬糧','Sense 低敏貓糧','汪汪專屬年菜組','貓砂團貨區'],
+ ['優彈力與新客','優彈力 · 歡慶優惠專區','NT$1 試吃包','新客滿 $499 免運'],
+ ['頁尾','LINE 客服','回到活動']];
+const inputs=[],anchors=/<a [^>]*href="([^"]*)"[^>]*>/g;
+const esc=s=>s.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const js=v=>JSON.stringify(v).replaceAll('<','\\u003c');
+const end='</scr'+'ipt>';
+let source,defaults,timer,valid=false;
+function status(t){$('#note').textContent=t}
+function read(i){
+ const t=inputs[i].value.trim();
+ if(!t)return defaults[i];
+ if(i===14&&/^#[\w-]+$/.test(t))return t;
+ try{const u=new URL(t);if(/^https?:\/\//i.test(t)&&!u.username&&!u.password&&!/[\s<>"]/.test(t))return u.href}catch{}
+ return false
+}
+function full(){
+ const links=inputs.map((_,i)=>read(i));
+ let idx=0;
+ let html=source.replaceAll('soundbook/',base+'soundbook/').replace(anchors,(tag,href)=>{
+  const key=idx===0?0:idx+4;idx++;
+  if(key===8&&links[key])tag=tag.replace(' onclick="meal();return false"','');
+  return tag.replace('href="'+href+'"',()=> 'href="'+esc(links[key]||href)+'"')
+ });
+ if(links[4])html=html.replace(/<button class="pill" id="buyBox"[^>]*>(.*?)<\/button>/,(_,label)=>'<a class="pill" id="buyBox" href="'+esc(links[4])+'">'+label+'</a>');
+ return html.replace(/q\('\.shopgo'\)\.href=path\?[^;]+;/,()=>"q('.shopgo').href="+js(links.slice(0,4))+"[i];")
+}
+function embed(){
+ const scripts=[];
+ let markup=full().replace(/<script>([\s\S]*?)<\/script>/g,(_,code)=>{scripts.push(code);return ''}).replace(/^[\s\S]*?(?=<style>)/,'')
+ .replace('body{margin:0;',':host{display:block} .bb-page{margin:0;').replace('html{scroll-behavior', '.bb-page{scroll-behavior')
+ .replace(/ onclick="([^"]+)"/g,(_,action)=>' data-action="'+esc(action)+'"');
+ const code=scripts.join('\n;\n').replaceAll('document.querySelector','scope.querySelector').replaceAll('document.documentElement','scope.firstElementChild');
+ return '<div data-bluebay-spring><template><div class="bb-page">'+markup+'</div></template></div>\n<script>\n(()=>{\n'+
+ "const host=document.currentScript.previousElementSibling;if(!host||host.shadowRoot)return;const scope=host.attachShadow({mode:'open'});scope.append(host.querySelector('template').content.cloneNode(true));\n"+
+ code+"\n;scope.querySelectorAll('[data-action]').forEach(el=>el.onclick=e=>{const act=el.dataset.action;e.preventDefault();if(act.startsWith('revealGift'))revealGift(act.split(\"'\")[1]);else if(act.startsWith('box('))box(Number(act[4]));else if(act.startsWith('meal'))meal();else if(el.id==='buyBox')info('新春限定禮盒','尚未開放購買')});\n"+
+ "scope.addEventListener('click',e=>{const a=e.target.closest('a[href^=\"#\"]');if(a){const target=scope.getElementById(a.hash.slice(1));if(target){e.preventDefault();target.scrollIntoView({block:'start'})}}});\n})();"+end
+}
+function preview(){
+ if(!valid)return;
+ frame.srcdoc='<!doctype html><meta charset="utf-8"><style>body{margin:0}</style><script>document.addEventListener("click",e=>{const a=e.composedPath().find(n=>n.tagName==="A");if(a&&!a.getAttribute("href").startsWith("#"))e.preventDefault()},true)'+end+embed()
+}
+function refresh(){
+ let count=0; valid=true;
+ inputs.forEach((el,i)=>{
+ const v=read(i);el.setCustomValidity(v===false?'請輸入完整的 https:// 或 http:// 網址':'');
+ if(v===false)valid=false;if(v)count++
+ });
+ $('#meter').textContent=count+' / '+inputs.length;
+ document.querySelectorAll('footer button').forEach(b=>b.disabled=!valid);
+ status(!valid?'請修正紅框網址，須以 https:// 或 http:// 開頭。':count===inputs.length?'連結已填齊，請核對目的地。':'禮盒或年菜組留白時，保留原本的提示視窗。');
+ clearTimeout(timer);timer=setTimeout(preview,450)
+}
+function init(s){
+ source=s;
+ const urls=Array.from(s.matchAll(anchors),m=>m[1]), cats='https://www.bluebaypetfood.com/categories/';
+ if(urls.length!==11||!s.includes("q('.shopgo').href=path?")||!s.includes('id="buyBox"')||!s.includes('onclick="meal();return false"'))throw Error('template');
+ defaults=[urls[0],cats+'bluebay-treats',urls[9],cats+'hot','',...urls.slice(1)];defaults[8]='';
+ groups.forEach(([title,...names],g)=>{
+ const d=document.createElement('details');d.open=g===1||g===2;
+ d.innerHTML='<summary><span>0'+(g+1)+'</span>'+title+'</summary>';$('#fields').append(d);
+ names.forEach(name=>{
+ const i=inputs.length, label=document.createElement('label'),el=document.createElement('input');
+ label.textContent=name;el.value=defaults[i];el.placeholder=defaults[i]||'尚未提供，可留白';el.inputMode='url';el.autocomplete='off';el.spellcheck=false;
+ if(!defaults[i])label.insertAdjacentHTML('beforeend','<small>待填</small>');
+ el.oninput=()=>{const tip=label.querySelector('small');if(tip)tip.textContent=el.value.trim()?'':'待填';refresh()};
+ inputs.push(el);label.append(el);d.append(label)
+ })
+ });refresh()
+}
+$('#reset').onclick=()=>{if(confirm('確定還原所有連結？本次填寫內容將清除。'))inputs.forEach((el,i)=>{el.value=defaults[i];el.oninput()})};
+$('#code').onclick=()=>{$('textarea').value=embed();$('dialog').showModal();$('textarea').select()};
+$('#close').onclick=()=>$('dialog').close();$('#select').onclick=()=>$('textarea').select();
+$('#copy').onclick=async()=>{try{await navigator.clipboard.writeText(embed());status('已複製 SHOPLINE HTML，請貼至支援自訂程式碼的區塊。')}catch{$('#code').click();status('瀏覽器未允許複製，請手動複製已選取的內容。')}};
+$('#download').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([full()],{type:'text/html;charset=utf-8'}));a.download='bluebay-spring-2027.html';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),30000)};
+function resize(phone){frame.classList.toggle('phone',phone);$('#mobile').setAttribute('aria-pressed',phone);$('#wide').setAttribute('aria-pressed',!phone);frame.style.width=phone?'100%':'1280px';frame.style.maxWidth=phone?'390px':'none';frame.style.flexShrink='0';frame.style.zoom=phone?1:$('.stage').clientWidth/1280}
+$('#mobile').onclick=()=>resize(true);$('#wide').onclick=()=>resize(false);
+window.onresize=()=>resize(frame.classList.contains('phone'));
+$('#original').href=base+'symphony.html?v=e5a63cf';
+(async()=>{try{const r=await fetch('symphony.html',{cache:'no-store'});if(!r.ok)throw Error();init(await r.text())}catch{status('無法讀取活動頁或頁面結構已變更，請重新整理或檢查版本。')}})();
+</script></html>
